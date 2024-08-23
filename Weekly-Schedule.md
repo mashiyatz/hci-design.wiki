@@ -11,7 +11,7 @@
 - Come with questions! 
 	
 ## Week 2: Debugging Unity
-- **Activity:** How much information is too much information? Let's look at the [The Yellow Paint Debate](https://knowyourmeme.com/memes/yellow-paint-game-design-debate)and discuss.
+- **Activity:** How much information is too much information? Let's look at the [The Yellow Paint Debate](https://knowyourmeme.com/memes/yellow-paint-game-design-debate) and discuss.
 - **Lecture:** We'll troubleshoot any issues you may have had setting up GitHub and/or Unity, and any technical challenges implementing UI for last week's assignment. I'll also share how I do debugging. From now on, we'll start the lecture portion of each class addressing your questions. For the second part of the lecture, we'll discuss where to source assets, and strategies for referencing them. 
 - **Workshop:** Revisit your notes from last week's design jam -- in your groups, implement some UI in Unity. 
 
