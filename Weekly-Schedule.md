@@ -30,7 +30,7 @@
 
 ## Week 4: Project 1 Due
 * **Activity:** Presentations and discussions led by your classmates.
-* **Lecture:** Lita Vinueza, Sonic Liberation Devices (SLDs) and tactile sound interfaces
+* **Lecture:** L. V., Sonic Liberation Devices (SLDs) and tactile sound interfaces
 
 **Assignments:**
 * Update your documentation with what you've been researching, and make sure it's easy for others to access. Try to make it screen-reader friendly, and share a link or folder to the class page.  
@@ -56,7 +56,7 @@
 
 ## Week 7: Project 2 Due
 * **Activity:** Presentations and discussions led by your classmates.
-* **Lecture:** Lily Crandall, on soft interfaces and paper prototyping
+* **Lecture:** L. C., on soft interfaces and paper prototyping
 
 **Assignments:**
 * Update your documentation with your most recent project and make sure it is accessible to your classmates and others -- add a link to the class page.
@@ -93,7 +93,7 @@
 
 ## Week 11: Accessibility
 * **Activity:** How do we make the creative process more inclusive? How do we keep ourselves accountable? Discuss some of the assumptions that you are making in your projects. 
-* Apoorva Avadhana, on accessible design 
+* **Lecture:** A. A., on accessible design 
 
 **Assignments:**
 * You might still be a ways away from having your project ready, but it's important to have ample time to share your work. Come with something you can playtest with your classmates, as well as guests who have not had any exposure to your progress thus far!
