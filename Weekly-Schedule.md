@@ -3,7 +3,7 @@
 - **Lecture:** I'll introduce myself and this class, and then we'll briefly review using the Unity Canvas to implement UI elements.
 - **Workshop:** Let's do a design jam -- in groups of four, plan out how you would design a game or app based on a prompt we'll decide in class.
 
-**Assignments**
+**Assignments:**
 - Complete survey about your skills, interests, and goals for the class.
 - Create a GitHub account and install `git` or GitHub Desktop on your device. 
 - Install Unity on your device, and clone the class repository using GitHub. Install the editor of your choice -- Visual Studio Code or Visual Studio feature the best integrations with Unity.
@@ -15,7 +15,7 @@
 - **Lecture:** We'll troubleshoot any issues you may have had setting up GitHub and/or Unity, and any technical challenges implementing UI for last week's assignment. I'll also share how I do debugging. From now on, we'll start the lecture portion of each class addressing your questions. For the second part of the lecture, we'll discuss where to source assets, and strategies for referencing them. 
 - **Workshop:** Revisit your notes from last week's design jam -- in your groups, implement some UI in Unity. 
 
-**Assignments**
+**Assignments:**
 * Choose a device that you have at home (I suggest something you can easily carry) and begin a deep dive through the [implosion method](https://doingsts.com/cms/wp-content/uploads/2018/10/dumit-implosion.pdf). Come to class with the device ready to discuss your progress with your peers, in preparation of a presentation for Week 4. 
 * Have a look at the Unity Asset Store and import assets through the Package Manager.
 * Import an audio, video, and 3D model each that are *not* from the Unity Asset Store into a project. If you get stuck, review their documentation -- note what works, and what doesn't, and how that may influence your workflow. 
@@ -25,14 +25,14 @@
 * **Lecture:** We will learn about implementing sounds in Unity (and the limitations therein), and I will briefly introduce the middleware Wwise. I'll show an implementation of MIDI output with Unity using a custom package.
 * **Workshop**: Share what you've been looking into with another member of the class. Spend some time with one another's devices, and observe how they use yours -- what are the "wrong" ways of using these items? And what does it mean to be right? 
 
-**Assignments**
+**Assignments:**
 * Project 1: A Deep Dive Into Quotidian Things
 
 ## Week 4: Project 1 Due
 * **Activity:** Presentations and discussions led by your classmates.
 * **Lecture:** Lita Vinueza, Sonic Liberation Devices (SLDs) and tactile sound interfaces
 
-**Assignments**
+**Assignments:**
 * Update your documentation with what you've been researching, and make sure it's easy for others to access. Try to make it screen-reader friendly, and share a link or folder to the class page.  
 * Build one of your Unity projects to at least two different devices, and note its responsiveness, errors that arise, or changes that you need to make for them to run.  
 
@@ -41,7 +41,7 @@
 * **Lecture:** I'll demonstrate how to create XR projects in Unity -- and why that process is endlessly frustrating -- and present brief overviews of alternatives for prototyping: Gravity Sketch, ShapesXR, Bezi, StereoKit
 * **Workshop:** In pairs, choose one or more of the alternatives discussed and follow a tutorial to create a project. Note the advantages and disadvantages of the tool you choose, especially as they compare with Unity.
 
-**Assignments**
+**Assignments:**
 * Find a 3D model of your device, and use any of the tools we discussed to render them in XR -- what details are lost through virtualization? And on the flip side, what do you gain?
 * (Optional) Try 3D scanning your device for the activity above.  
 
@@ -50,16 +50,15 @@
 * **Lecture:** I'll demonstrate body segmentation using Unity Barracuda and keijiro's bodypix package, and hand tracking with Leap Motion 2 and SDK.
 * **Workshop:** There will be several sensor-based projects/apps set up for you to try -- observations their limitations, and how different apps adapt or compromise around them. What does using these sensors add that otherwise couldn't be expressed through touch?
 
-**Assignments**
+**Assignments:**
 * Project 2: Innovative Misuse
-### Optional Reading:
-* Watch: *Coded Bias*
+* (Optional) Watch: *Coded Bias*
 
 ## Week 7: Project 2 Due
 * **Activity:** Presentations and discussions led by your classmates.
 * **Lecture:** Lily Crandall, on soft interfaces and paper prototyping
 
-**Assignments**
+**Assignments:**
 * Update your documentation with your most recent project and make sure it is accessible to your classmates and others -- add a link to the class page.
 * Have another look at the alterations you've come up with for Project 2, and consider what you would need to actually build them. Choose one or more features and research their implementation -- see if you can distill them to as few discrete additions possible. What do you compromise about each idea through this exercise of simplification? 
 * Create a paper prototype of one of these features -- use scrap and tape, sketches and flow charts -- that can help you and a potential playtester (i.e., your classmates) test an assumption you may have through a quick roleplay. Be prepared to share in class! 
@@ -69,7 +68,7 @@
 * **Lecture:** I'll introduce some simple circuits using the Arduino Uno, some buttons and sensor inputs, and an LED output, and review with you the basics of electronics, including terms that will help you navigate spec sheets.  
 * **Workshop:** Each of you will receive an Arduino Uno kit. With a partner, try out one or more of the circuits I demonstrated. Look through the other circuit components included in the kit -- see if you can look up their spec sheets.
 
-**Assignments**
+**Assignments:**
 * Install the Arduino IDE if you haven't done so in class.
 * Install [Ardity](https://ardity.dwilches.com/), a Unity package for communication with Arduino. Revisit our very first assignment, and try to change the intensity of a light source in Unity using the Arduino.
 * Iterate upon your paper prototype, and begin a list of materials you will need if you haven't already to create a prototype. Consider what we've learned as part of your toolkit, while also aiming for simplicity -- how would these tools serve you towards better capturing the discretized changes you've already identified? 
@@ -80,7 +79,7 @@
 * **Lecture:** Let's take some time to review what we've been learning up until now -- I'd like to catch up on Unity questions, debug any circuits you may have struggled with on the Arduino, and explain serial communication, which lets us combine the two. 
 * **Workshop**: Take some time to play with the Xbox Adaptive Controller and the Logitech Adaptive Gaming Kit for inspiration. Consider how you can simplify the interaction with your device and still achieve the same goal or functionality. 
 
-**Assignments**
+**Assignments:**
 * Catch up on any missed assignments, and update your documentation to include your explorations thus far.
 * Start gathering the materials you will need for your prototype, the earlier you get them, the better. Remember, we are not reinventing the wheel -- working with code and electronics allows us to have finer control over customization. Be judicious about what you need to make, and what's already available. 
 
@@ -89,21 +88,21 @@
 * **Lecture:** I'll set up a Raspberry Pi and connect it with an Arduino and screen, and run a Linux build of a Unity project.  
 * **Workshop**: Try building one of your old Unity projects into Raspberry Pi. 
 
-**Assignments**
+**Assignments:**
 * Record of video of you using your project. In the video, or in writing, address your next steps and obstacles, and share an outline mapping your production process between now and the end of the semester.
 
 ## Week 11: Accessibility
 * **Activity:** How do we make the creative process more inclusive? How do we keep ourselves accountable? Discuss some of the assumptions that you are making in your projects. 
 * Apoorva Avadhana, on accessible design 
 
-**Assignments**
+**Assignments:**
 * You might still be a ways away from having your project ready, but it's important to have ample time to share your work. Come with something you can playtest with your classmates, as well as guests who have not had any exposure to your progress thus far!
 
 ## Week 12: Playtesting
 * **Activity:** We'll spend the first half of class playtesting each other's projects -- take notes, and try not to give your playtesters more context than what they need. Observe how they might behave differently from your assumptions. 
 * **Workshop:** Let's debrief in the second half of class -- to what extent were you able to communicate what you wanted through your project? What are some areas that you hope to improve. Note that not all feedback is actionable, especially when you have a deadline -- let's prioritize what we should fix over the next couple weeks. 
 
-**Assignments**
+**Assignments:**
 * Document the feedback you received, and how you may or may not respond to them. Iterate on your prototype accordingly.
 
 ## Week 13: Finishing Touches
@@ -111,7 +110,7 @@
 * **Lecture:** I'll share details about your final presentation, and how you may want to showcase your work.
 * **Workshop:** Ask questions, and share resources. While you and your classmates may have taken your projects in different directions, you may encounter a lot of the same obstacles.  
 
-**Assignments**
+**Assignments:**
 * Complete your prototype, making sure to document your process. Sharing what doesn't work and why is as important as a product that does work.
 
 ## Week 14: Makeup Class or Office Hours.
