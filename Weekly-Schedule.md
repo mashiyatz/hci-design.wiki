@@ -1,4 +1,4 @@
-Week 1
+## Week 1
 - **Activity:** I'll bring a few different devices for us to play with. Pay attention to their textures, figure out how they work. What do they make you think and feel? 
 - **Lecture:** I'll introduce myself and this class, and then we'll briefly review using the Unity Canvas to implement UI elements.
 - **Workshop:** Let's do a design jam -- in groups of four, plan out how you would design a game or app based on a prompt we'll decide in class.
@@ -9,7 +9,7 @@ Week 1
 - Get reacquainted with the Unity interface. Create a 3D scene, and add a button or slider to change the brightness or color of the light (or some other parameter of your choosing). 
 - Come with questions! 
 	
-**Week 2**
+## Week 2
 - **Activity:** How much information is too much information? Let's look at the [The Yellow Paint Debate](https://knowyourmeme.com/memes/yellow-paint-game-design-debate)and discuss.
 - **Lecture:** We'll troubleshoot any issues you may have had setting up GitHub and/or Unity, and any technical challenges implementing UI for last week's assignment. I'll also share how I do debugging. From now on, we'll start the lecture portion of each class addressing your questions. 
 - **Workshop:** Revisit your notes from last week's design jam -- in your groups, implement some UI in Unity. 
@@ -18,21 +18,21 @@ Week 1
 * Have a look at the Unity Asset Store and import assets through the Package Manager.
 * Import an audio, video, and 3D model each that are *not* from the Unity Asset Store into a project. If you get stuck, review their documentation -- note what works, and what doesn't, and how that may influence your workflow. 
 
-# Week 3
+## Week 3
 * **Activity:** We will look at art made out of everyday objects. What is so fascinating about depictions of the quotidian? What does it mean when we misuse or distort them?  
 * **Lecture:** We will learn about implementing sounds in Unity (and the limitations therein), and I will briefly introduce the middleware Wwise. I'll show an implementation of MIDI output with Unity using a custom package.
 * **Workshop**: Share what you've been looking into with another member of the class. Spend some time with one another's devices, and observe how they use yours -- what are the "wrong" ways of using these items? And what does it mean to be right? 
 ### Assignments:
 * Project 1: A Deep Dive Into Quotidian Things
 
-## **Week 4**: Project 1 Due
+## Week 4: Project 1 Due
 * **Activity:** Presentations and discussions led by your classmates.
 * **Lecture:** Lita Vinueza, Sonic Liberation Devices (SLDs) and tactile sound interfaces
 ### Assignments: 
 * Update your documentation with what you've been researching, and make sure it's easy for others to access. Try to make it screen-reader friendly, and share a link or folder to the class page.  
 * Build one of your Unity projects to at least two different devices, and note its responsiveness, errors that arise, or changes that you need to make for them to run.  
 
-## **Week 5**
+## Week 5
 * **Activity:** How is AR/VR being used in industry? How did it begin? Let's look into clients and case studies of companies using XR -- who do we see? 
 * **Lecture:** I'll demonstrate how to create XR projects in Unity -- and why that process is endlessly frustrating -- and present brief overviews of alternatives for prototyping: Gravity Sketch, ShapesXR, Bezi, StereoKit
 * **Workshop:** In pairs, choose one or more of the alternatives discussed and follow a tutorial to create a project. Note the advantages and disadvantages of the tool you choose, especially as they compare with Unity.   
@@ -40,7 +40,7 @@ Week 1
 * Find a 3D model of your device, and use any of the tools we discussed to render them in XR -- what details are lost through virtualization? And on the flip side, what do you gain?
 * (Optional) Try 3D scanning your device for the activity above.  
 
-## **Week 6**
+## Week 6
 * **Discussion:** What are some assumptions we make about how someone uses a device? Consider the bifurcated roles of the camera in art and surveillance.
 * **Lecture:** I'll demonstrate body segmentation using Unity Barracuda and keijiro's bodypix package, and hand tracking with Leap Motion 2 and SDK.
 * **Workshop:** There will be several sensor-based projects/apps set up for you to try -- observations their limitations, and how different apps adapt or compromise around them. What does using these sensors add that otherwise couldn't be expressed through touch?
@@ -49,7 +49,7 @@ Week 1
 ### Optional Reading:
 * Watch: *Coded Bias*
 
-## **Week 7**
+## Week 7: Project 2 Due
 * **Activity:** Presentations and discussions led by your classmates.
 * **Lecture:** Lily Crandall, on soft interfaces and paper prototyping
 ### Assignments:
@@ -57,7 +57,7 @@ Week 1
 * Have another look at the alterations you've come up with for Project 2, and consider what you would need to actually build them. Choose one or more features and research their implementation -- see if you can distill them to as few discrete additions possible. What do you compromise about each idea through this exercise of simplification? 
 * Create a paper prototype of one of these features -- use scrap and tape, sketches and flow charts -- that can help you and a potential playtester (i.e., your classmates) test an assumption you may have through a quick roleplay. Be prepared to share in class! 
 
-## **Week 8**
+## Week 8
 * **Activity:** Let's share our paper prototypes with each other, and record any insights into our ideas. While we're at it -- what exactly **is** a prototype? Let's discuss as a class our expectations, and what you want to communicate through your creations by the end of the semester.   
 * **Lecture:** I'll introduce some simple circuits using the Arduino Uno, some buttons and sensor inputs, and an LED output, and review with you the basics of electronics, including terms that will help you navigate spec sheets.  
 * **Workshop:** Each of you will receive an Arduino Uno kit. With a partner, try out one or more of the circuits I demonstrated. Look through the other circuit components included in the kit -- see if you can look up their spec sheets.
