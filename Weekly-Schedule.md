@@ -113,6 +113,6 @@
 **Assignments:**
 * Complete your prototype, making sure to document your process. Sharing what doesn't work and why is as important as a product that does work.
 
-## Week 14: Makeup Class or Office Hours.
+## Week 14: Makeup Class
 
 ## Week 15: Final Presentation
