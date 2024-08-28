@@ -91,7 +91,7 @@
 **Assignments:**
 * Record of video of you using your project. In the video, or in writing, address your next steps and obstacles, and share an outline mapping your production process between now and the end of the semester.
 
-## Week 11: Accessibility
+## Week 11: Accessibility First
 * **Activity:** How do we make the creative process more inclusive? How do we keep ourselves accountable? Discuss some of the assumptions that you are making in your projects. 
 * **Lecture:** A. A., on accessible design 
 
@@ -105,7 +105,7 @@
 **Assignments:**
 * Document the feedback you received, and how you may or may not respond to them. Iterate on your prototype accordingly.
 
-## Week 13: Finishing Touches
+## Week 13: Reflections & Finishing Touches
 * **Activity:** Why do we do this? How do we express our beliefs in the things that we create? How are these beliefs communicated throughout our design process?
 * **Lecture:** I'll share details about your final presentation, and how you may want to showcase your work.
 * **Workshop:** Ask questions, and share resources. While you and your classmates may have taken your projects in different directions, you may encounter a lot of the same obstacles.  
