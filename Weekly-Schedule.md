@@ -16,7 +16,7 @@
 - **Workshop:** Revisit your notes from last week's design jam -- in your groups, implement some UI in Unity. 
 
 **Assignments:**
-* Choose a device that you have at home (I suggest something you can easily carry) and begin a deep dive through the [implosion method](https://doingsts.com/cms/wp-content/uploads/2018/10/dumit-implosion.pdf). Come to class with the device ready to discuss your progress with your peers, in preparation of a presentation for Week 4. 
+* Choose an analog device that you have at home (I suggest something you can easily carry) and begin a deep dive through the [implosion method](https://doingsts.com/cms/wp-content/uploads/2018/10/dumit-implosion.pdf). Come to class with the device ready to discuss your progress with your peers, in preparation of a presentation for Week 4. 
 * Have a look at the Unity Asset Store and import assets through the Package Manager.
 * Import an audio, video, and 3D model each that are *not* from the Unity Asset Store into a project. If you get stuck, review their documentation -- note what works, and what doesn't, and how that may influence your workflow. 
 
