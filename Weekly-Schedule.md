@@ -1,7 +1,7 @@
 ## Week 1: Introducing the Unity Canvas
 - **Activity:** I'll bring a few different devices for us to play with. Pay attention to their textures, figure out how they work. What do they make you think and feel? 
 - **Lecture:** I'll introduce myself and this class, and then we'll briefly review using the Unity Canvas to implement UI elements.
-- **Workshop:** Let's do a design jam -- in groups of four, plan out how you would design a game or app based on a prompt we'll decide in class.
+- **Workshop:** Let's do a design jam! In groups of two or four, plan out how you would design an app for the card game Texas Hold'em, but there's a catch -- tune into class to find out! 
 
 **Assignments:**
 - Complete survey about your skills, interests, and goals for the class.
