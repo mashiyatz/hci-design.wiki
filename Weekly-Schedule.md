@@ -4,7 +4,6 @@
 - **Workshop:** Let's do a design jam! In groups of two or four, plan out how you would design an app for the card game Texas Hold'em, but there's a catch -- tune into class to find out! 
 
 **Assignments:**
-- Complete survey about your skills, interests, and goals for the class.
 - Create a GitHub account and install `git` or GitHub Desktop on your device. 
 - Install Unity on your device, and clone the class repository using GitHub. Install the editor of your choice -- Visual Studio Code or Visual Studio feature the best integrations with Unity.
 - Get reacquainted with the Unity interface. Create a 3D scene, and add a button or slider to change the brightness or color of the light (or some other parameter of your choosing). 
