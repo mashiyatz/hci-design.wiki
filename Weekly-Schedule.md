@@ -8,6 +8,18 @@
 - Install Unity on your device, and clone the class repository using GitHub. Install the editor of your choice -- Visual Studio Code or Visual Studio feature the best integrations with Unity.
 - Get reacquainted with the Unity interface. Create a 3D scene, and add a button or slider to change the brightness or color of the light (or some other parameter of your choosing). 
 - Come with questions! Add them to your blog so that I could take a look at them ahead of class next week.
+
+**Resources:**
+
+_Unity_
+- [Introduction to the Unity Canvas](https://youtu.be/OD-p1eMsyrU?feature=shared)
+- [UI Button](https://youtu.be/J5ZNuM6K27E?feature=shared)
+- [Turn a light on and off](https://www.youtube.com/watch?v=UG3KpCq23bs&ab_channel=JeffKomarow)
+- The above will help you get started with creating interactions. I recommend making your way through the entire Unity UI [playlist](https://youtube.com/playlist?list=PLX2vGYjWbI0Qp0sD8_RKgbWul7z_eyNAv&feature=shared) if you want to learn about the other components. Other than the fact that the narration is incredibly dry, there may be a few differences with the version of Unity that you're using -- the `Button` and `Text` options in later versions of Unity prompt you to use `TextMeshPro`, which was only a plugin in earlier versions. If you want to follow the examples exactly, look for the `Legacy` option in the UI menu.
+
+_GitHub_
+- [Cloning a GitHub repository with GitHub Desktop](https://docs.github.com/en/desktop/adding-and-cloning-repositories/cloning-a-repository-from-github-to-github-desktop)
+- [Installing `git`](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) and [`git` cheatsheet](https://education.github.com/git-cheat-sheet-education.pdf)
 	
 ## Week 2: Debugging Unity
 - **Activity:** How much information is too much information? Let's look at the [The Yellow Paint Debate](https://knowyourmeme.com/memes/yellow-paint-game-design-debate) and discuss.
