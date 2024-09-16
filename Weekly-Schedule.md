@@ -22,13 +22,18 @@ _GitHub_
 - [Installing `git`](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) and [`git` cheatsheet](https://education.github.com/git-cheat-sheet-education.pdf)
 	
 ## Week 2: Debugging Unity
-- **Activity:** How much information is too much information? Let's look at the [The Yellow Paint Debate](https://knowyourmeme.com/memes/yellow-paint-game-design-debate) and discuss. 
+- **Activity:** How much information is too much information? Let's look at the [The Yellow Paint Debate](https://knowyourmeme.com/memes/yellow-paint-game-design-debate) and discuss.
+    - Masahiro Sakurai on UI:
+        - [Clarity vs. Style](https://youtu.be/UjW_TTNtXEM?feature=shared)
+        - [I Want to Choose Fast!](https://youtu.be/-_3ZnSiwlnc?feature=shared)
+        - [Making Things Clear, Even Without Words](https://youtu.be/psGx8fOlus0?feature=shared)
 - **Lecture:** We'll troubleshoot any issues you may have had setting up GitHub and/or Unity, and any technical challenges implementing UI for last week's assignment. I'll also share how I do debugging. From now on, we'll start the lecture portion of each class addressing your questions. For the second part of the lecture, we'll discuss where to source assets, and strategies for referencing them. 
-- **Workshop:** Revisit your notes from last week's design jam -- in your groups, implement some UI in Unity. 
+- **Workshop:** Revisit your notes from last week's design jam -- in your groups, think about how you would implement UI for your card game using Unity -- take this time to research the documentation and ask more specific questions about implementing elements. How could you communicate rules without words? 
 
 **Assignments:**
-* Choose an analog device that you have at home (I suggest something you can easily carry) and begin a deep dive through the [implosion method](https://doingsts.com/cms/wp-content/uploads/2018/10/dumit-implosion.pdf). Come to class with the device ready to discuss your progress with your peers, in preparation of a presentation for Week 4. 
-* Have a look at the Unity Asset Store and import assets through the Package Manager.
+* Choose an analog device that you have at home (I suggest something you can easily carry) and begin a deep dive through the [implosion method](https://doingsts.com/cms/wp-content/uploads/2018/10/dumit-implosion.pdf). Come to class with the device ready to discuss your progress with your peers, in preparation of a presentation for Week 4.
+    - I recommend reading the above article on the implosion method, or at least reading through the section **How Is the World in “It” and How Is “It” in the World?** I think it will give you some inspiration!
+* Have a look at the Unity Asset Store and import assets through the Package Manager. Try to set them in a new scene.
 * Import an audio, video, and 3D model each that are *not* from the Unity Asset Store into a project. If you get stuck, review their documentation -- note what works, and what doesn't, and how that may influence your workflow. 
 
 ## Week 3: Sound in Unity
