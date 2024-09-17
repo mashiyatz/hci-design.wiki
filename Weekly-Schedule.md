@@ -29,6 +29,7 @@ _GitHub_
         - [I Want to Choose Fast!](https://youtu.be/-_3ZnSiwlnc?feature=shared)
         - [Making Things Clear, Even Without Words](https://youtu.be/psGx8fOlus0?feature=shared)
     - [Game UI Database](https://www.gameuidatabase.com/)
+    - Testing the [Bread Winner](https://breadwinner.app/) plugin prototype by [Isabel Lee](https://isabellee.me/)
 - **Lecture:** We'll troubleshoot any issues you may have had setting up GitHub and/or Unity, and any technical challenges implementing UI for last week's assignment. I'll also share how I do debugging. From now on, we'll start the lecture portion of each class addressing your questions. For the second part of the lecture, we'll discuss where to source assets, and strategies for referencing them. 
 - **Workshop:** Revisit your notes from last week's design jam -- in your groups, think about how you would implement UI for your card game using Unity -- take this time to research the documentation and ask more specific questions about implementing elements. How could you communicate rules without words? 
 
