@@ -23,7 +23,7 @@ _GitHub_
 	
 ## Week 2: Debugging Unity
 - **Activity:** How much information is too much or too little information when designing UI? What does it mean when we say that something is intuitive (and why are we often wrong)? 
-    - [The Yellow Paint Debate](https://knowyourmeme.com/memes/yellow-paint-game-design-debate)
+    - [The Yellow Paint Debate](https://kotaku.com/yellow-paint-debate-ff7-rebirth-demo-resident-evil-4-1851249608)
     - Masahiro Sakurai on UI:
         - [Clarity vs. Style](https://youtu.be/UjW_TTNtXEM?feature=shared)
         - [I Want to Choose Fast!](https://youtu.be/-_3ZnSiwlnc?feature=shared)
