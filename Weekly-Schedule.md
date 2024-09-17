@@ -22,11 +22,13 @@ _GitHub_
 - [Installing `git`](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) and [`git` cheatsheet](https://education.github.com/git-cheat-sheet-education.pdf)
 	
 ## Week 2: Debugging Unity
-- **Activity:** How much information is too much information? Let's look at the [The Yellow Paint Debate](https://knowyourmeme.com/memes/yellow-paint-game-design-debate) and discuss.
+- **Activity:** How much information is too much or too little information when designing UI? What does it mean when we say that something is intuitive (and why are we often wrong)? 
+    - [The Yellow Paint Debate](https://knowyourmeme.com/memes/yellow-paint-game-design-debate)
     - Masahiro Sakurai on UI:
         - [Clarity vs. Style](https://youtu.be/UjW_TTNtXEM?feature=shared)
         - [I Want to Choose Fast!](https://youtu.be/-_3ZnSiwlnc?feature=shared)
         - [Making Things Clear, Even Without Words](https://youtu.be/psGx8fOlus0?feature=shared)
+    - [Game UI Database](https://www.gameuidatabase.com/)
 - **Lecture:** We'll troubleshoot any issues you may have had setting up GitHub and/or Unity, and any technical challenges implementing UI for last week's assignment. I'll also share how I do debugging. From now on, we'll start the lecture portion of each class addressing your questions. For the second part of the lecture, we'll discuss where to source assets, and strategies for referencing them. 
 - **Workshop:** Revisit your notes from last week's design jam -- in your groups, think about how you would implement UI for your card game using Unity -- take this time to research the documentation and ask more specific questions about implementing elements. How could you communicate rules without words? 
 
