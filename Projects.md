@@ -1,7 +1,9 @@
 # Project 1 (Due Week 4): A Deep Dive into Quotidian Things
 Choose an analog device from your everyday life -- the more ordinary, the less you've thought about it until now, the better. Study it in as much detail as you can -- whether that means the materials used to make it, where it was manufactured, how it was advertised, and beyond, anything goes! -- and note your insights about what it says about the world, about why it exists and came to be the way it is, or about you.
 
-Prepare a short experience or presentation summarizing your discoveries, in whatever medium of your choosing, that tells us a story about your device. Challenge the way we think about it. You will have time as well to explain your process and research, which you will be expected to have documented for us to see.  
+Prepare a short experience or presentation summarizing your discoveries, in whatever medium of your choosing, that tells us a story about your device. Challenge the way we think about it. You will have time as well to explain your process and research, which you will be expected to have documented for us to see.
+
+What makes an object **analog**? I'm using it quite generally to mean simply something that's not digital or computerized. Perhaps another way of saying it is that it doesn't use electricity. 
 
 # Project 2 (Due Week 7): Innovative Misuse
 Take your device fully out of its context. Can you imagine it used a different way? For whom, and why? And what interfaces would you add (or subtract) so that one might approach the device in a new way, for another function? Explore different directions, imagine new possibilities, take things apart and see how they look inside. Don't hold back! -- your only constraint is being able to communicate your vision to us visually, whether through sketches, video, 3D renderings, sculptures, demonstrations, and so on. 
@@ -12,3 +14,15 @@ In a presentation, you will explain the new function, who it serves, and how. Wh
 Choose one of your ideas, and implement it in your device in such a way that it communicates the newly-added function to its user and audience. Focus on interaction to draw out this feature -- what kind of inputs bring a user towards action?
 
 Try to convince us that we're missing out if we don't build it! 
+
+# References
+
+A running list of some examples that may fit the theme of this class and what this project asks of you:
+- [Office Chair Experience](https://www.yuanzichen.com/office-chair-experience) by Oliver Yuan
+- [Lamp Hat](https://josephinewang.net/Lamp-Hat) by Josephine Wang
+- [Ice Bucket Diffuser](https://zhong.studio/ice-bucket-diffuser) by Vera Zhong and Karina Chow
+- [Sam/Josh's Phone](https://www.samdearmas.com/designing-the-absurd/sams-phone-joshs-phone) by Sam de Armas and Josh Zhong
+- [Robo-boy Swamp Escape](https://www.trespimentel.com/work/roboboy-swamp-escape) by Tres Pimentel
+- [Rock Keyboard](https://xinyiwang.art/rock-keyboard) by Cindy Wang
+- [Phi Phi's Quantum Tuna Cans](https://www.instagram.com/p/CtSGssAPn5F/) by Yuke Ding and me!
+- [Neopatch](https://www.karinachowtime.com/portfolio/neopatch) by Karina Chow and Daniel Wai

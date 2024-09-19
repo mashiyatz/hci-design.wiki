@@ -41,7 +41,7 @@ _GitHub_
 
 ## Week 3: Sound in Unity
 * **Activity:** We will look at art made out of everyday objects. What is so fascinating about depictions of the quotidian? What does it mean when we misuse or distort them?  
-* **Lecture:** We will learn about implementing sounds in Unity (and the limitations therein), and I will briefly introduce the middleware Wwise. I'll show an implementation of MIDI output with Unity using a custom package.
+* **Lecture:** We will learn about implementing sounds in Unity (and the limitations therein), and I will briefly introduce the middleware Wwise. I'll show an implementation of MIDI output with Unity using a custom package and the Leap Motion 2. 
 * **Workshop**: Share what you've been looking into with another member of the class. Spend some time with one another's devices, and observe how they use yours -- what are the "wrong" ways of using these items? And what does it mean to be right? 
 
 **Assignments:**
