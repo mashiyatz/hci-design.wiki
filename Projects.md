@@ -26,3 +26,4 @@ A running list of some examples that may fit the theme of this class and what th
 - [Rock Keyboard](https://xinyiwang.art/rock-keyboard) by Cindy Wang
 - [Phi Phi's Quantum Tuna Cans](https://www.instagram.com/p/CtSGssAPn5F/) by Yuke Ding and me!
 - [Neopatch](https://www.karinachowtime.com/portfolio/neopatch) by Karina Chow and Daniel Wai
+- [Coffee Cup Temperature Indicator](https://zelifergin.cargo.site/Physical-Computing) by Elif Ergin (this is a great example of how to keep a blog for class, too!) 
