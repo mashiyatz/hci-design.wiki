@@ -3,7 +3,7 @@ Choose an analog device from your everyday life -- the more ordinary, the less y
 
 Prepare a short experience or presentation summarizing your discoveries, in whatever medium of your choosing, that tells us a story about your device. Challenge the way we think about it. You will have time as well to explain your process and research, which you will be expected to have documented for us to see. Your presentation should  engage with the following questions as a minimum: **Why does this object exist, especially in the form (shape, color, texture, etc.) and context that you found or use it? How did it come to be that way?**
 
-What makes an object **analog**? I'm using it quite generally to mean simply something that's not digital or computerized. Perhaps another way of saying it is that it doesn't use electricity. 
+What makes an object **analog**? I'm using it quite generally to mean simply something that's not digital or computerized. Perhaps another way of saying it is that it doesn't use electricity, but if you find yourself inspired by something that breaks this definition, don’t let me stop you! 
 
 # Project 2 (Due Week 7): Innovative Misuse
 Take your device fully out of its context. Can you imagine it used a different way? For whom, and why? And what interfaces would you add (or subtract) so that one might approach the device in a new way, for another function? Explore different directions, imagine new possibilities, take things apart and see how they look inside. Don't hold back! -- your only constraint is being able to communicate your vision to us visually, whether through sketches, video, 3D renderings, sculptures, demonstrations, and so on. 
