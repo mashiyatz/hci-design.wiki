@@ -40,12 +40,12 @@ _GitHub_
 * Import an audio, video, and 3D model each that are *not* from the Unity Asset Store into a project. If you get stuck, review their documentation -- note what works, and what doesn't, and how that may influence your workflow. 
 
 ## Week 3: Sound in Unity
-* **Activity:** We will look at art made out of everyday objects. What is so fascinating about depictions of the quotidian? What does it mean when we misuse or distort them?  
-* **Lecture:** We will learn about implementing sounds in Unity (and the limitations therein), and I will briefly introduce the middleware Wwise. I'll show an implementation of MIDI output with Unity using a custom package and the Leap Motion 2. 
+* **Activity:** We will look at art made out of everyday objects. What is so fascinating about depictions of the quotidian? What does it mean when we misuse or distort them?
+* **Lecture:** We will learn about implementing sounds in Unity (and the limitations therein). I'll show an implementation of MIDI output with Unity using a custom package and the Leap Motion 2. We will also spend some time scripting in Unity to understand how design decisions are propagated as code, using the card game wireframes from last week.
 * **Workshop**: Share what you've been looking into with another member of the class. Spend some time with one another's devices, and observe how they use yours -- what are the "wrong" ways of using these items? And what does it mean to be right? 
 
 **Assignments:**
-* Project 1: A Deep Dive Into Quotidian Things
+* Project 1: A Deep Dive Into Quotidian Things. Plan your presentation for 7 minutes at most, leaving another 3 minutes for questions from the class.
 
 ## Week 4: Project 1 Due
 * **Activity:** Presentations and discussions led by your classmates.
