@@ -1,7 +1,7 @@
 # Project 1 (Due Week 4): A Deep Dive into Quotidian Things
 Choose an analog device from your everyday life -- the more ordinary, the less you've thought about it until now, the better. Study it in as much detail as you can -- whether that means the materials used to make it, where it was manufactured, how it was advertised, and beyond, anything goes! -- and note your insights about what it says about the world, about why it exists and came to be the way it is, or about you.
 
-Prepare a short experience or presentation summarizing your discoveries, in whatever medium of your choosing, that tells us a story about your device. Challenge the way we think about it. You will have time as well to explain your process and research, which you will be expected to have documented for us to see.
+Prepare a short experience or presentation summarizing your discoveries, in whatever medium of your choosing, that tells us a story about your device. Challenge the way we think about it. You will have time as well to explain your process and research, which you will be expected to have documented for us to see. Your presentation should  engage with the following questions as a minimum: **Why does this object exist, especially in the form (shape, color, texture, etc.) and context that you found or use it? How did it come to be that way?**
 
 What makes an object **analog**? I'm using it quite generally to mean simply something that's not digital or computerized. Perhaps another way of saying it is that it doesn't use electricity. 
 
