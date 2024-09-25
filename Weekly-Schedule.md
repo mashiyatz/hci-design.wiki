@@ -41,7 +41,21 @@ _GitHub_
 
 ## Week 3: Sound in Unity
 * **Activity:** We will look at art made out of everyday objects. What is so fascinating about depictions of the quotidian? What does it mean when we misuse or distort them?
-* **Lecture:** We will learn about implementing sounds in Unity (and the limitations therein). I'll show an implementation of MIDI output with Unity using a custom package and the Leap Motion 2. We will also spend some time scripting in Unity to understand how design decisions are propagated as code, using the card game wireframes from last week.
+    - Marcel Duchamp's [readymade](https://www.moma.org/collection/terms/readymade)
+    - On Kawara's [100 Years Calendar](https://www.diaart.org/exhibition/exhibitions-projects/on-kawara-exhibition)
+    - [Found object](https://www.moma.org/collection/terms/found-object)
+    - [Chindōgu (珍道具)](https://www.tofugu.com/japan/chindogu-japanese-inventions/)
+    - [Still life](https://www.tate.org.uk/art/art-terms/s/still-life)
+    - [Search other examples!](https://public.work/)
+* **Lecture:** We will learn about implementing sounds in Unity (and the limitations therein). We will also spend some time scripting in Unity to understand how design decisions are propagated as code, using the card game wireframes from last week.
+    - Resources for downloading assets:
+        - [itch.io](https://itch.io/game-assets): You can find a lot of good resources here for a variety of assets, paid and free, mostly by indie developers. 
+        - [Kenney's Assets](https://kenney.nl/)
+        - [freesound](https://freesound.org/)
+        - [Sketchfab](https://sketchfab.com/)
+        - [TurboSquid](https://www.turbosquid.com/)
+        - [Google Material Assets](https://fonts.google.com/icons)
+    - [Wwise](https://www.audiokinetic.com/en/wwise/overview/): Audio engine for Unity - it's outside the scope of this class, but great for working with immersive sounds. 
 * **Workshop**: Share what you've been looking into with another member of the class. Spend some time with one another's devices, and observe how they use yours -- what are the "wrong" ways of using these items? And what does it mean to be right? 
 
 **Assignments:**

@@ -5,6 +5,11 @@ Prepare a short experience or presentation summarizing your discoveries, in what
 
 What makes an object **analog**? I'm using it quite generally to mean simply something that's not digital or computerized. Perhaps another way of saying it is that it doesn't use electricity, but if you find yourself inspired by something that breaks this definition, don’t let me stop you! 
 
+Some references that might be helpful for planning a presentation:
+- [Transcending Boundaries](https://docs.google.com/presentation/d/1LO5v4gUCplmv5w91c9e8_p2YcQzne5wxxlaC-5MsHhk/edit?usp=sharing): A presentation I did with a few others for a prototype we designed for the UN lobby. This is designed a little more like a pitch, so it may not apply as much, but it could give you some inspiration on how to limit text.
+- [In Search of Convergence](https://vimeo.com/949936458) by Tres Pimentel: This is a thesis presentation, so it contains much more information than what you're expected to share, but I think it is a great example of presenting research.
+- [10-20-30 Rule](https://www.microsoft.com/en-us/microsoft-365-life-hacks/presentations/10-20-30-rule-of-powerpoint): Approaching your slides as a design project is a worthy exercise in itself. I find these guidelines more applicable for business presentations, but the points about fewer slides, larger text is always relevant.
+
 # Project 2 (Due Week 7): Innovative Misuse
 Take your device fully out of its context. Can you imagine it used a different way? For whom, and why? And what interfaces would you add (or subtract) so that one might approach the device in a new way, for another function? Explore different directions, imagine new possibilities, take things apart and see how they look inside. Don't hold back! -- your only constraint is being able to communicate your vision to us visually, whether through sketches, video, 3D renderings, sculptures, demonstrations, and so on. 
 
