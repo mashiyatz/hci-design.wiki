@@ -63,24 +63,24 @@ _GitHub_
 
 ## Week 4: Project 1 Due
 * **Activity:** Presentations and discussions led by your classmates.
-* **Lecture:** L. V., Sonic Liberation Devices (SLDs) and tactile sound interfaces
+* **Lecture:** [Lita Vinueza](https://github.com/mashiyatz/hci-design.git), Designing Interfaces for Transformation
 
 **Assignments:**
 * Update your documentation with what you've been researching, and make sure it's easy for others to access. Try to make it screen-reader friendly, and share a link or folder to the class page.  
 * Build one of your Unity projects to at least two different devices, and note its responsiveness, errors that arise, or changes that you need to make for them to run.  
 
-## Week 5: Designing for XR 
-* **Activity:** How is AR/VR being used in industry? How did it begin? Let's look into clients and case studies of companies using XR -- who do we see? 
-* **Lecture:** I'll demonstrate how to create XR projects in Unity -- and why that process is endlessly frustrating -- and present brief overviews of alternatives for prototyping: Gravity Sketch, ShapesXR, Bezi, StereoKit
-* **Workshop:** In pairs, choose one or more of the alternatives discussed and follow a tutorial to create a project. Note the advantages and disadvantages of the tool you choose, especially as they compare with Unity.
+## Week 5: Introduction to Arduino
+* **Activity:** Let's discuss the next step of our project - designing a fresh concept for our device that changes the way it is used through digital augmentation. How can we distinguish an enhancement that is effective versus one that is superfluous?
+* **Lecture:** I'll introduce some simple circuits using the Arduino Uno, some buttons and sensor inputs, and an LED output, and review with you the basics of electronics, including terms that will help you navigate spec sheets. I'll also show [Ardity](https://ardity.dwilches.com/), a Unity package for communicating with the Arduino, and demonstrate how it can be used to easily interface with your projects in new ways.    
+* **Workshop:** You will receive an Arduino Uno kit. With a partner, try out one or more of the circuits I demonstrated. Look through the other circuit components included in the kit -- see if you can look up their spec sheets.
 
 **Assignments:**
-* Find a 3D model of your device, and use any of the tools we discussed to render them in XR -- what details are lost through virtualization? And on the flip side, what do you gain?
-* (Optional) Try 3D scanning your device for the activity above.  
+* Install the Arduino IDE and [Ardity](https://ardity.dwilches.com/) if you haven't done so in class. Revisit our very first assignment, and try to change the intensity of a light source in Unity using the Arduino. 
+* Consider whether any of the circuit components in the Arduino kit could be of use as you plan your idea, and search the Arduino website or visit MicroCenter to research other parts. 
 
 ## Week 6: Hand and Body Tracking with Unity
 * **Discussion:** What are some assumptions we make about how someone uses a device? Consider the bifurcated roles of the camera in art and surveillance.
-* **Lecture:** I'll demonstrate body segmentation using Unity Barracuda and keijiro's bodypix package, and hand tracking with Leap Motion 2 and SDK.
+* **Lecture:** I'll demonstrate body segmentation using Unity Barracuda and keijiro's bodypix package, and hand tracking with Leap Motion 2 and SDK. I'll also show how you can use the sensors with your Arduino to program similar interactions.
 * **Workshop:** There will be several sensor-based projects/apps set up for you to try -- observations their limitations, and how different apps adapt or compromise around them. What does using these sensors add that otherwise couldn't be expressed through touch?
 
 **Assignments:**
@@ -89,28 +89,28 @@ _GitHub_
 
 ## Week 7: Project 2 Due
 * **Activity:** Presentations and discussions led by your classmates.
-* **Lecture:** L. C., on soft interfaces and paper prototyping
+* **Lecture:** [Lily Crandall](https://crandull.com/), on soft interfaces and paper prototyping
 
 **Assignments:**
 * Update your documentation with your most recent project and make sure it is accessible to your classmates and others -- add a link to the class page.
 * Have another look at the alterations you've come up with for Project 2, and consider what you would need to actually build them. Choose one or more features and research their implementation -- see if you can distill them to as few discrete additions possible. What do you compromise about each idea through this exercise of simplification? 
 * Create a paper prototype of one of these features -- use scrap and tape, sketches and flow charts -- that can help you and a potential playtester (i.e., your classmates) test an assumption you may have through a quick roleplay. Be prepared to share in class! 
 
-## Week 8: Introduction to Arduino
-* **Activity:** Let's share our paper prototypes with each other, and record any insights into our ideas. While we're at it -- what exactly **is** a prototype? Let's discuss as a class our expectations, and what you want to communicate through your creations by the end of the semester.   
-* **Lecture:** I'll introduce some simple circuits using the Arduino Uno, some buttons and sensor inputs, and an LED output, and review with you the basics of electronics, including terms that will help you navigate spec sheets.  
-* **Workshop:** Each of you will receive an Arduino Uno kit. With a partner, try out one or more of the circuits I demonstrated. Look through the other circuit components included in the kit -- see if you can look up their spec sheets.
+## Week 8: Prototyping for XR
+* **Activity:** Let's share our paper prototypes with each other, and record any insights into our ideas. What exactly is the role of a prototype? Let's discuss as a class our expectations, and what you want to communicate through your creations by the end of the semester. 
+* **Lecture:** I'll demonstrate how to create XR projects in Unity -- and why that process is endlessly frustrating -- and present brief overviews of alternatives for prototyping: Gravity Sketch, ShapesXR, Bezi, and StereoKit. How is AR/VR being used in industry? How did it begin? Let's look into clients and case studies of companies using XR -- who do we see?
+* **Workshop:** In pairs, choose one or more of the alternatives discussed and follow a tutorial to create a project. Note the advantages and disadvantages of the tool you choose, especially as they compare with Unity.
 
 **Assignments:**
-* Install the Arduino IDE if you haven't done so in class.
-* Install [Ardity](https://ardity.dwilches.com/), a Unity package for communication with Arduino. Revisit our very first assignment, and try to change the intensity of a light source in Unity using the Arduino.
-* Iterate upon your paper prototype, and begin a list of materials you will need if you haven't already to create a prototype. Consider what we've learned as part of your toolkit, while also aiming for simplicity -- how would these tools serve you towards better capturing the discretized changes you've already identified? 
-* Consider whether any of the circuit components in the Arduino kit could be of use, and search the Arduino website or visit MicroCenter to research other parts.  
+* Find a 3D model of your device, and use any of the tools we discussed to render them in XR -- what details are lost through virtualization? And on the flip side, what do you gain?
+* (Optional) Try 3D scanning your device for the activity above.
+* Iterate upon your paper prototype, and begin a list of materials you will need to create a prototype. Consider what we've learned as part of your toolkit, while also aiming for simplicity -- how would these tools serve you towards better capturing the discretized changes you've already identified?  
+ 
 
-## Week 9: Serial Communication Between Unity and Arduino
+## Week 9: Multisensory Immersive Experiences
 * **Activity:** Let's look at some of the projects requested on **Makers Making Change** -- what are other spaces where you have see channels open for various abilities? What does it mean for something to be open source? We'll look at the licensing details at Unity, and I'll share some alternatives I would consider and why.
-* **Lecture:** Let's take some time to review what we've been learning up until now -- I'd like to catch up on Unity questions, debug any circuits you may have struggled with on the Arduino, and explain serial communication, which lets us combine the two. 
-* **Workshop**: Take some time to play with the Xbox Adaptive Controller and the Logitech Adaptive Gaming Kit for inspiration. Consider how you can simplify the interaction with your device and still achieve the same goal or functionality. 
+* **Lecture:** Let's take some time to review what we've been learning up until now -- I'd like to catch up on Unity questions and debug any circuits you may have struggled with on the Arduino. I'll demonstrate how to use some of the more complex components in our electronics kit in combination with Unity to create a multisensory experience. 
+* **Workshop:** Break down the use case of your prototype into discrete steps, and be as specific as you can be. For each step, identify the action that the user must make, noting the senses or abilities needed and the assumptions therein. Choose one of these steps, and consider how you could engage the user in a different way while achieving the same goal, perhaps by engaging another one of their senses. 
 
 **Assignments:**
 * Catch up on any missed assignments, and update your documentation to include your explorations thus far.
@@ -119,14 +119,15 @@ _GitHub_
 ## Week 10: Prototyping with the Raspberry Pi 
 * **Activity:** Let's discuss sustainability in the design process, and how we can prototype responsibly. How can we practice taking only what we need?  
 * **Lecture:** I'll set up a Raspberry Pi and connect it with an Arduino and screen, and run a Linux build of a Unity project.  
-* **Workshop**: Try building one of your old Unity projects into Raspberry Pi. 
+* **Workshop**: Try building one of your old Unity projects into Raspberry Pi, and note any errors that arise in the process.  
 
 **Assignments:**
 * Record of video of you using your project. In the video, or in writing, address your next steps and obstacles, and share an outline mapping your production process between now and the end of the semester.
 
 ## Week 11: Accessibility First
 * **Activity:** How do we make the creative process more inclusive? How do we keep ourselves accountable? Discuss some of the assumptions that you are making in your projects. 
-* **Lecture:** A. A., on accessible design 
+* **Lecture:** [Apoorva Avadhana](https://itp.nyu.edu/itp/apoorva-avadhana/), on maintaining an accessible design practice
+* **Workshop**: Take some time to play with the Xbox Adaptive Controller and the Logitech Adaptive Gaming Kit for inspiration. Consider how you can simplify the interaction with your device and still achieve the same goal or functionality. 
 
 **Assignments:**
 * You might still be a ways away from having your project ready, but it's important to have ample time to share your work. Come with something you can playtest with your classmates, as well as guests who have not had any exposure to your progress thus far!
