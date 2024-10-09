@@ -52,6 +52,7 @@ _GitHub_
         - [itch.io](https://itch.io/game-assets): You can find a lot of good resources here for a variety of assets, paid and free, mostly by indie developers. 
         - [Kenney's Assets](https://kenney.nl/)
         - [freesound](https://freesound.org/)
+        - [BBC Sound Effects](https://sound-effects.bbcrewind.co.uk/)
         - [Sketchfab](https://sketchfab.com/)
         - [TurboSquid](https://www.turbosquid.com/)
         - [Google Material Assets](https://fonts.google.com/icons)
@@ -71,7 +72,12 @@ _GitHub_
 
 ## Week 5: Introduction to Arduino
 * **Activity:** Let's discuss the next step of our project - designing a fresh concept for our device that changes the way it is used through digital augmentation. How can we distinguish an enhancement that is effective versus one that is superfluous?
-* **Lecture:** I'll introduce some simple circuits using the Arduino Uno, some buttons and sensor inputs, and an LED output, and review with you the basics of electronics, including terms that will help you navigate spec sheets. I'll also show [Ardity](https://ardity.dwilches.com/), a Unity package for communicating with the Arduino, and demonstrate how it can be used to easily interface with your projects in new ways.    
+* **Lecture:** I'll introduce some simple circuits using the Arduino Uno, some buttons and sensor inputs, and an LED output, and review with you the basics of electronics, including terms that will help you navigate spec sheets. I'll also show [Ardity](https://ardity.dwilches.com/), a Unity package for communicating with the Arduino, and demonstrate how it can be used to easily interface with your projects in new ways.
+    - Resources for Arduino:
+        - [Arduino IDE](https://www.arduino.cc/en/software): You will need this to write C++ scripts for your Arduino.
+        - [ITP Physical Computing Labs](https://itp.nyu.edu/physcomp/lessons/): A handy resource for getting introduced to electronics, including exercises and tutorial videos (many created by one of the Arduino [co-founders](https://tigoe.com/), who has taught me as well).
+        - [Fritzing](https://fritzing.org/): Software for drawing circuit diagrams, useful for documentation and communicating resources.
+        - [MicroCenter](https://www.microcenter.com/): An electronics retailer in the city, if you'd like to buy some of your own equipment.
 * **Workshop:** You will receive an Arduino Uno kit. With a partner, try out one or more of the circuits I demonstrated. Look through the other circuit components included in the kit -- see if you can look up their spec sheets.
 
 **Assignments:**
