@@ -81,11 +81,12 @@ _GitHub_
 * **Workshop:** You will receive an Arduino Uno kit. With a partner, try out one or more of the circuits I demonstrated. Look through the other circuit components included in the kit -- see if you can look up their spec sheets.
 
 **Assignments:**
-* Install the Arduino IDE and [Ardity](https://ardity.dwilches.com/) if you haven't done so in class. Revisit our very first assignment, and try to change the intensity of a light source in Unity using the Arduino. 
-* Consider whether any of the circuit components in the Arduino kit could be of use as you plan your idea, and search the Arduino website or visit MicroCenter to research other parts. 
+* Install the Arduino IDE.
+* Install [Ardity](https://ardity.dwilches.com/). Revisit our very first assignment, and try to change the intensity of a light source in Unity using the Arduino. Note that you will have to change some settings in your editor to allow communication with the Arduino -- refer to the note at the bottom of the link.
+* Consider whether any of the circuit components in the Arduino kit could be of use as you plan out how you will augment your device, and search the Arduino website or visit MicroCenter to research other parts. 
 
 ## Week 6: Hand and Body Tracking with Unity
-* **Discussion:** What are some assumptions we make about how someone uses a device? Consider the bifurcated roles of the camera in art and surveillance.
+* **Discussion:** Where do we see sensors in our everyday lives? Consider the bifurcated roles of the camera in art and surveillance. Let's also build a simple circuit using a proximity sensor.
 * **Lecture:** I'll demonstrate body segmentation using Unity Barracuda and keijiro's bodypix package, and hand tracking with Leap Motion 2 and SDK. I'll also show how you can use the sensors with your Arduino to program similar interactions.
 * **Workshop:** There will be several sensor-based projects/apps set up for you to try -- observations their limitations, and how different apps adapt or compromise around them. What does using these sensors add that otherwise couldn't be expressed through touch?
 

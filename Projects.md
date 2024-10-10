@@ -8,14 +8,16 @@ What makes an object **analog**? I'm using it quite generally to mean simply som
 Some references that might be helpful for planning a presentation:
 - [Transcending Boundaries](https://docs.google.com/presentation/d/1LO5v4gUCplmv5w91c9e8_p2YcQzne5wxxlaC-5MsHhk/edit?usp=sharing): A presentation I did with a few others for a prototype we designed for the UN lobby. This is designed a little more like a pitch, so it may not apply as much, but it could give you some inspiration on how to limit text.
 - [In Search of Convergence](https://vimeo.com/949936458) by Tres Pimentel: This is a thesis presentation, so it contains much more information than what you're expected to share, but I think it is a great example of presenting research. Feel free to browse [other presentations](https://vimeo.com/itpred) as well to get some inspiration. 
-- [10-20-30 Rule](https://www.microsoft.com/en-us/microsoft-365-life-hacks/presentations/10-20-30-rule-of-powerpoint): Approaching your slides as a design project is a worthy exercise in itself. I find these guidelines more applicable for business presentations, but the points about fewer slides, larger text is always relevant.
+- [10-20-30 Rule](https://www.microsoft.com/en-us/microsoft-365-life-hacks/presentations/10-20-30-rule-of-powerpoint): Approaching your slides as a design project is a worthy exercise in itself. I find these guidelines more applicable for pitches or business presentations, but the points about fewer slides, larger text are always relevant.
 
-# Project 2 (Due Week 7): Innovative Misuse
-Take your device fully out of its context. Can you imagine it used a different way? For whom, and why? And what interfaces would you add (or subtract) so that one might approach the device in a new way, for another function? Explore different directions, imagine new possibilities, take things apart and see how they look inside. Don't hold back! -- your only constraint is being able to communicate your vision to us visually, whether through sketches, video, 3D renderings, sculptures, demonstrations, and so on. 
+# Project 2 (Due Week 7): Innovating Misuse Through Digital Augmentation
+Take your device fully out of its context. Can you imagine it used a different way? For whom, and why? And what interfaces or features would you add so that one might approach the device in a new way, for another function? Explore different directions, imagine new possibilities, take things apart and see how they look inside. Don't hold back! -- your constraints are the following: 
+- Add at least one digital component to your design. This augmentation can be as small or as subtle as you like, or a total transformation.
+- Communicate your vision to us visually, whether through sketches, video, 3D renderings, sculptures, demonstrations, and so on. They don't need to be complete or high fidelity, but you should be able to justify your decisions.
 
-In a presentation, you will explain the new function, who it serves, and how. Why does it exist? Be prepared to answer questions from your audience. 
+In a presentation, you will explain the new function, who it serves, and how. Why does it (or why *should* it) exist? Be prepared to answer questions from your audience. 
 
-# Project 3 (Due Week 15): Prototype!
+# Project 3 (Due Week 15): A Dream Made Feasible
 Choose one of your ideas, and implement it in your device in such a way that it communicates the newly-added function to its user and audience. Focus on interaction to draw out this feature -- what kind of inputs bring a user towards action?
 
 Try to convince us that we're missing out if we don't build it! 
