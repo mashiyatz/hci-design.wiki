@@ -52,17 +52,19 @@ _GitHub_
         - [itch.io](https://itch.io/game-assets): You can find a lot of good resources here for a variety of assets, paid and free, mostly by indie developers. 
         - [Kenney's Assets](https://kenney.nl/)
         - [freesound](https://freesound.org/)
+        - [Open Game Art](https://opengameart.org/)
         - [BBC Sound Effects](https://sound-effects.bbcrewind.co.uk/)
         - [Sketchfab](https://sketchfab.com/)
         - [TurboSquid](https://www.turbosquid.com/)
         - [Google Material Assets](https://fonts.google.com/icons)
     - [Wwise](https://www.audiokinetic.com/en/wwise/overview/): Audio engine for Unity - it's outside the scope of this class, but great for working with immersive sounds. 
+    - [Introduction to Audio in Unity by Brackeys](https://youtu.be/6OT43pvUyfY?si=92FsUJ-v3qoNEnkq)
 * **Workshop**: Share what you've been looking into with another member of the class. Spend some time with one another's devices, and observe how they use yours -- what are the "wrong" ways of using these items? And what does it mean to be right? 
 
 **Assignments:**
 * Project 1: A Deep Dive Into Quotidian Things. Plan your presentation for 7 minutes at most, leaving another 3 minutes for questions from the class.
 
-## Week 4: Project 1 Due
+## Week 4: [A Deep Dive Into Quotidian Things](./Projects.md#project-1-due-week-4-a-deep-dive-into-quotidian-things)
 * **Activity:** Presentations and discussions led by your classmates.
 * **Lecture:** [Lita Vinueza](https://github.com/mashiyatz/hci-design.git), Designing Interfaces for Transformation
 
@@ -85,16 +87,25 @@ _GitHub_
 * Install [Ardity](https://ardity.dwilches.com/). Revisit our very first assignment, and try to change the intensity of a light source in Unity using the Arduino. Note that you will have to change some settings in your editor to allow communication with the Arduino -- refer to the note at the bottom of the link.
 * Consider whether any of the circuit components in the Arduino kit could be of use as you plan out how you will augment your device, and search the Arduino website or visit MicroCenter to research other parts. 
 
-## Week 6: Hand and Body Tracking with Unity
-* **Discussion:** Where do we see sensors in our everyday lives? Consider the bifurcated roles of the camera in art and surveillance. Let's also build a simple circuit using a proximity sensor.
-* **Lecture:** I'll demonstrate body segmentation using Unity Barracuda and keijiro's bodypix package, and hand tracking with Leap Motion 2 and SDK. I'll also show how you can use the sensors with your Arduino to program similar interactions.
-* **Workshop:** There will be several sensor-based projects/apps set up for you to try -- observations their limitations, and how different apps adapt or compromise around them. What does using these sensors add that otherwise couldn't be expressed through touch?
+## Week 6: Using Sensors with Ardiuno and Unity
+* **Discussion:** Where do we see sensors in our everyday lives? Consider the bifurcated roles of the camera in art and surveillance. 
+    - Sensing as a Service (SaaS?):
+        - [Numina](https://numina.co/): Measurement and aggregation of city curb data.
+        - [Butlr](https://www.butlr.com/): An ambient sensing platform for buildings, including for enterprise or elderly care.
+        - [NYC Speed Camera Program](https://www.nyc.gov/html/dot/html/motorist/vision-zero-safe-driving.shtml#speed-cameras)
+            - [Pig Observer](https://pig.observer/)
+            - [Realtime Traffic Observer](https://webcams.nyctmc.org/map)
+    - Sensing as an Artform:
+        - [Danny Rozin's Kinetic Mirrors](https://www.wired.com/story/daniel-rozin-mechanical-mirrors/)
+        - [Yeseul Song's Invisible Sculptures](https://yeseul.com/Invisible-and-Existent-at-Clayarch-Museum-8-Invisible-Sculptures)
+* **Lecture:** I'll demonstrate body segmentation using [Unity Barracuda](https://docs.unity3d.com/Packages/com.unity.barracuda@3.0/manual/index.html) and [keijiro's bodypix package](https://github.com/keijiro/BodyPixSentis), and hand tracking with the [Leap Motion 2](https://leap2.ultraleap.com/products/leap-motion-controller-2/) and [Ultraleap SDK](https://docs.ultraleap.com/xr-and-tabletop/xr/unity/index.html). I'll also show how you can use sensors with your Arduino to program similar interactions.
+* **Workshop:** Let's build circuits together using various types of sensors -- including an ultrasonic sensor, force sensing resistor, photoresistor, and the time-of-flight sensor. 
 
 **Assignments:**
 * Project 2: Innovative Misuse
 * (Optional) Watch: *Coded Bias*
 
-## Week 7: Project 2 Due
+## Week 7: [Innovative Misuse Through Digital Augmentation](./Projects.md#project-2-due-week-7-innovating-misuse-through-digital-augmentation)
 * **Activity:** Presentations and discussions led by your classmates.
 * **Lecture:** [Lily Crandall](https://crandull.com/), on soft interfaces and paper prototyping
 

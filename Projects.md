@@ -17,7 +17,7 @@ Take your device fully out of its context. Can you imagine it used a different w
 
 In a presentation, you will explain the new function, who it serves, and how. Why does it (or why *should* it) exist? Be prepared to answer questions from your audience. 
 
-# Project 3 (Due Week 15): A Dream Made Feasible
+# Project 3 (Due Week 15): Dreams Made Real Through Prototyping
 Choose one of your ideas, and implement it in your device in such a way that it communicates the newly-added function to its user and audience. Focus on interaction to draw out this feature -- what kind of inputs bring a user towards action?
 
 Try to convince us that we're missing out if we don't build it! 
