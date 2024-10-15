@@ -99,7 +99,8 @@ _GitHub_
         - [Danny Rozin's Kinetic Mirrors](https://www.wired.com/story/daniel-rozin-mechanical-mirrors/)
         - [Yeseul Song's Invisible Sculptures](https://yeseul.com/Invisible-and-Existent-at-Clayarch-Museum-8-Invisible-Sculptures)
 * **Lecture:** I'll demonstrate body segmentation using [Unity Barracuda](https://docs.unity3d.com/Packages/com.unity.barracuda@3.0/manual/index.html) and [keijiro's bodypix package](https://github.com/keijiro/BodyPixSentis), and hand tracking with the [Leap Motion 2](https://leap2.ultraleap.com/products/leap-motion-controller-2/) and [Ultraleap SDK](https://docs.ultraleap.com/xr-and-tabletop/xr/unity/index.html). I'll also show how you can use sensors with your Arduino to program similar interactions.
-* **Workshop:** Let's build circuits together using various types of sensors -- including an ultrasonic sensor, force sensing resistor, photoresistor, and the time-of-flight sensor. 
+    - [Bodypix Examples in Unity by keijiro](https://github.com/keijiro/BodyPixSample)
+* **Workshop:** Let's build circuits together using various types of sensors -- including an ultrasonic sensor, force sensing resistor, phototransistor, and the time-of-flight sensor. How do we debug circuits, and how do we check that we've wired things correctly?
 
 **Assignments:**
 * Project 2: Innovative Misuse
