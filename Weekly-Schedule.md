@@ -96,11 +96,18 @@ _GitHub_
             - [Pig Observer](https://pig.observer/)
             - [Realtime Traffic Observer](https://webcams.nyctmc.org/map)
     - Sensing as an Artform:
-        - [Danny Rozin's Kinetic Mirrors](https://www.wired.com/story/daniel-rozin-mechanical-mirrors/)
-        - [Yeseul Song's Invisible Sculptures](https://yeseul.com/Invisible-and-Existent-at-Clayarch-Museum-8-Invisible-Sculptures)
+        - [Kinetic Mirrors](https://www.wired.com/story/daniel-rozin-mechanical-mirrors/) by Danny Rozin
+        - [Invisible Sculptures](https://yeseul.com/Invisible-and-Existent-at-Clayarch-Museum-8-Invisible-Sculptures) by Yeseul Song
 * **Lecture:** I'll demonstrate body segmentation using [Unity Barracuda](https://docs.unity3d.com/Packages/com.unity.barracuda@3.0/manual/index.html) and [keijiro's bodypix package](https://github.com/keijiro/BodyPixSentis), and hand tracking with the [Leap Motion 2](https://leap2.ultraleap.com/products/leap-motion-controller-2/) and [Ultraleap SDK](https://docs.ultraleap.com/xr-and-tabletop/xr/unity/index.html). I'll also show how you can use sensors with your Arduino to program similar interactions.
-    - [Bodypix Examples in Unity by keijiro](https://github.com/keijiro/BodyPixSample)
+    - [Bodypix Examples in Unity](https://github.com/keijiro/BodyPixSample) by keijiro
 * **Workshop:** Let's build circuits together using various types of sensors -- including an ultrasonic sensor, force sensing resistor, phototransistor, and the time-of-flight sensor. How do we debug circuits, and how do we check that we've wired things correctly?
+    - Consider using one or more of the sensors below for your projects:
+        - [Ultrasonic Distance Sensor](https://itp.nyu.edu/physcomp/labs/lab-ultrasonic-distance-sensor/)
+        - [Time-of-Flight Distance Sensor](https://itp.nyu.edu/physcomp/i2c-communication-with-a-time-of-flight-distance-sensor/)
+        - [Force Sensitive Resistor](https://learn.adafruit.com/force-sensitive-resistor-fsr/using-an-fsr)
+        - [Photoresistor](https://vimeo.com/372103855#t=3m24s)
+        - [Thermistor](https://learn.adafruit.com/thermistor/using-a-thermistor)
+        - [Grove Temperature & Humidity Sensor](https://wiki.seeedstudio.com/Grove-TemperatureAndHumidity_Sensor/)
 
 **Assignments:**
 * Project 2: Innovative Misuse
