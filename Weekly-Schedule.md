@@ -110,12 +110,12 @@ _GitHub_
         - [Grove Temperature & Humidity Sensor](https://wiki.seeedstudio.com/Grove-TemperatureAndHumidity_Sensor/)
 
 **Assignments:**
-* Project 2: Innovative Misuse
+* Project 2: Innovating Misuse
 * (Optional) Watch: *Coded Bias*
 
-## Week 7: [Innovative Misuse Through Digital Augmentation](./Projects.md#project-2-due-week-7-innovating-misuse-through-digital-augmentation)
+## Week 7: [Innovating Misuse Through Digital Augmentation](https://github.com/mashiyatz/hci-design/wiki/Projects#project-2-due-week-7-innovating-misuse-through-digital-augmentation)
 * **Activity:** Presentations and discussions led by your classmates.
-* **Lecture:** [Lily Crandall](https://crandull.com/), on soft interfaces and paper prototyping
+* **Lecture:** [Lily Crandall](https://crandull.com/), on prototyping, and soft and intangible interfaces.
 
 **Assignments:**
 * Update your documentation with your most recent project and make sure it is accessible to your classmates and others -- add a link to the class page.

@@ -15,7 +15,7 @@ Take your device fully out of its context. Can you imagine it used a different w
 - Add at least one digital component to your design. This augmentation can be as small or as subtle as you like, or a total transformation.
 - Communicate your vision to us visually, whether through sketches, video, 3D renderings, sculptures, demonstrations, and so on. They don't need to be complete or high fidelity, but you should be able to justify your decisions.
 
-In a presentation, you will explain the new function, who it serves, and how. Why does it (or why *should* it) exist? Be prepared to answer questions from your audience. 
+In a presentation, you will explain the new function, **who** it serves, and **how**. **Why** does it (or why *should* it) exist? Be prepared to answer questions from your audience. 
 
 Some references that might be helpful:
 - [A Familial Juncture](https://crandull.com/thesis) by Lily Crandall: This page is also a good example of documentation, but note in particular the drawing and digital rendering in Day 13 and Day 21, respectively, which give a general impression of the final piece. The [abstract](https://crandull.com/A-Familial-Juncture) in the project page shares the motivation for the work as an archival process.
