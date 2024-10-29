@@ -122,7 +122,9 @@ _GitHub_
 * Have another look at the alterations you've come up with for Project 2, and consider what you would need to actually build them. Choose one or more features and research their implementation -- see if you can distill them to as few discrete additions possible. What do you compromise about each idea through this exercise of simplification? 
 * Create a paper prototype of one of these features -- use scrap and tape, sketches and flow charts -- that can help you and a potential playtester (i.e., your classmates) test an assumption you may have through a quick roleplay. Be prepared to share in class! 
 
-## Week 8: Prototyping for XR
+## Week 8a: Prototyping for XR
+*Note: The original agenda for this week's class is below -- if you feel that you would benefit from taking a deeper dive into these topics, let me know and we'll make time to include them.*
+
 * **Activity:** Let's share our paper prototypes with each other, and record any insights into our ideas. What exactly is the role of a prototype? Let's discuss as a class our expectations, and what you want to communicate through your creations by the end of the semester. 
 * **Lecture:** I'll demonstrate how to create XR projects in Unity -- and why that process is endlessly frustrating -- and present brief overviews of alternatives for prototyping: Gravity Sketch, ShapesXR, Bezi, and StereoKit. How is AR/VR being used in industry? How did it begin? Let's look into clients and case studies of companies using XR -- who do we see?
 * **Workshop:** In pairs, choose one or more of the alternatives discussed and follow a tutorial to create a project. Note the advantages and disadvantages of the tool you choose, especially as they compare with Unity.
@@ -132,6 +134,17 @@ _GitHub_
 * (Optional) Try 3D scanning your device for the activity above.
 * Iterate upon your paper prototype, and begin a list of materials you will need to create a prototype. Consider what we've learned as part of your toolkit, while also aiming for simplicity -- how would these tools serve you towards better capturing the discretized changes you've already identified?  
  
+## Week 8b: Roleplaying & Paper Prototyping 
+
+* **Activity**: Choose one of your ideas for your prototype. Break down how it is used into steps, and be as specific as possible, identifying the action that the user must make for each step, and the senses or abilities needed to complete it. 
+* **Lecture**: Our creative process is naturally filled with assumptions about how our users will interact with our work. Prototypes let us test these assumptions, and craft more informed hypotheses that we can test in kind through iteration. 
+    * Example: We're redesigning the entrance to 16W 61st Street. What are the changes we want to include? What are all the steps for getting through the entrance, given those new features? What assumptions are we making about this whole process, and how can we test them *in our classroom*?
+* **Workshop**: Let's build our own prototypes -- identify an assumption you have about your device, and design a prototype that will let you test it with your classmates. These can be hand drawn, acted out, or even spoken aloud!
+    * We'll alternate between 7 minutes of prototyping, followed by another 7 minutes of testing, and repeat this for a few rounds. With each round, refine your prototype, or choose another assumption that you wish to test. 
+    * Make sure to *document* what you observe, or questions that arise in the process. Take pictures, videos, or write notes. 
+
+**Assignments**
+* Begin a bill of materials you will need to create a prototype. Consider what we've learned as part of your toolkit, and identify what you need to research, especially in terms of technologies. You will soon determine whether a physical prototype or virtual prototype will be more appropriate for your project.
 
 ## Week 9: Multisensory Immersive Experiences
 * **Activity:** Let's look at some of the projects requested on **Makers Making Change** -- what are other spaces where you have see channels open for various abilities? What does it mean for something to be open source? We'll look at the licensing details at Unity, and I'll share some alternatives I would consider and why.
