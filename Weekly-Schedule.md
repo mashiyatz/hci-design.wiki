@@ -146,7 +146,9 @@ _GitHub_
 **Assignments**
 * Begin a bill of materials you will need to create a prototype. Consider what we've learned as part of your toolkit, and identify what you need to research, especially in terms of technologies. You will soon determine whether a physical prototype or virtual prototype will be more appropriate for your project.
 
-## Week 9: Multisensory Immersive Experiences
+## Week 9a: Multisensory Immersive Experiences
+*Note: The original agenda for this week's class is below -- if you feel that you would benefit from taking a deeper dive into these topics, let me know and we'll make time to include them.*
+
 * **Activity:** Let's look at some of the projects requested on **Makers Making Change** -- what are other spaces where you have see channels open for various abilities? What does it mean for something to be open source? We'll look at the licensing details at Unity, and I'll share some alternatives I would consider and why.
 * **Lecture:** Let's take some time to review what we've been learning up until now -- I'd like to catch up on Unity questions and debug any circuits you may have struggled with on the Arduino. I'll demonstrate how to use some of the more complex components in our electronics kit in combination with Unity to create a multisensory experience. 
 * **Workshop:** Break down the use case of your prototype into discrete steps, and be as specific as you can be. For each step, identify the action that the user must make, noting the senses or abilities needed and the assumptions therein. Choose one of these steps, and consider how you could engage the user in a different way while achieving the same goal, perhaps by engaging another one of their senses. 
@@ -154,6 +156,14 @@ _GitHub_
 **Assignments:**
 * Catch up on any missed assignments, and update your documentation to include your explorations thus far.
 * Start gathering the materials you will need for your prototype, the earlier you get them, the better. Remember, we are not reinventing the wheel -- working with code and electronics allows us to have finer control over customization. Be judicious about what you need to make, and what's already available. 
+
+## Week 9b: Digital Prototyping with XR
+* **Activity:** Let's share updates on our R&D process. What have you tested so far and what were your findings? What do you plan on doing next? I'll record our notes on our class repository.  
+* **Lecture:** I'll share a quick demonstration of Bezi for building a interactive 3D environment for prototyping in VR -- and show how it compares with building a simple scene to a headset using Unity. 
+* **Workshop:** Continue working on your project -- some tasks you may find helpful are written below:
+    - Begin writing a bill of materials for your prototype, identifying the item you need, a link to where it can be purchased, its cost, a description, and purpose -- I'll compile these materials for the department, so that we get our tools as soon as possible and adjust our process according to our constraints. 
+    - **Share and update your blog** so that we can keep up with each other's progress. Have a look at each other's blogs and share insights.
+    - Design the next iteration of your prototype -- try to either: (1) test a feature or assumption with as simple a setup as possible, or (2) simulate the setting and experience of using your device with the 3D tool (e.g., Unity, Bezi, ShapesXR, etc.) of your choice. Make sure to document any user testing! 
 
 ## Week 10: Prototyping with the Raspberry Pi 
 * **Activity:** Let's discuss sustainability in the design process, and how we can prototype responsibly. How can we practice taking only what we need?  
