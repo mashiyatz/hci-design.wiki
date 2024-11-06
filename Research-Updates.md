@@ -30,12 +30,16 @@ Progress reports and meeting notes for the prototyping phase of the class projec
 ## Florence: OASO Stylus
 
 ### 11/5
-- AR component: Need glasses that can connect via Bluetooth to a pen -- 
+- AR/VR component: Need glasses that can connect via Bluetooth to a pen -- 
     - Any apps that already exist that let you connect headset to pen via Bluetooth. 
     - What are the different ways of tracking pen movement?
 - Bluetooth: Pen needs to be able to connect to different devices
 - Next steps:
     - Look into XR gloves -- haptic feedback
+    - See: 
+        - [Wacom VR Pen](https://www.creativebloq.com/3d/draft-what-is-a-vr-stylus-and-who-needs-one)
+        - [Logitech VR Pen](https://www.logitech.com/en-us/products/vr/mx-ink.html)
+
 
 ### 10/29
 - Focusing on XR integration while using the pen, recording the sketch so that it can be projected to other surfaces.
