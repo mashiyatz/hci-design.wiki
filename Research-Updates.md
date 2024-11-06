@@ -3,6 +3,20 @@ Progress reports and meeting notes for the prototyping phase of the class projec
 
 ## Aditi: Level Tool  
 
+### 11/5
+- Accessibility -- audio features + digital display
+- What materials would be required?
+    - Aluminum because it's light, tempered glass
+    - OLED is preferred (better brightness/contrast, but also more expensive), LCD is more common -- we have small screens with the Arduino
+    - ESP32 instead of Arduino UNO because it can use Bluetooth
+    - MPU-6050 sensor (accelerometer, gyroscope)
+- What kind of audio feedback?
+    - See other digital tools -- buzzer vs. speaker?
+- Solar-powered -- required light, will increase production cost
+- Next steps: 
+    - Audio output
+    - Digital screen
+
 ### 10/29
 - Considering three add-ons while maintaining the shape and weight of the tool:
     - Laser
@@ -15,6 +29,14 @@ Progress reports and meeting notes for the prototyping phase of the class projec
 
 ## Florence: OASO Stylus
 
+### 11/5
+- AR component: Need glasses that can connect via Bluetooth to a pen -- 
+    - Any apps that already exist that let you connect headset to pen via Bluetooth. 
+    - What are the different ways of tracking pen movement?
+- Bluetooth: Pen needs to be able to connect to different devices
+- Next steps:
+    - Look into XR gloves -- haptic feedback
+
 ### 10/29
 - Focusing on XR integration while using the pen, recording the sketch so that it can be projected to other surfaces.
     - Two types of implementations: (1) the pen itself records what it draws and delivers that to another device, and (2) the headset uses a camera to record the drawing.
@@ -23,10 +45,35 @@ Progress reports and meeting notes for the prototyping phase of the class projec
 
 ## Jackson: Wallet
 
-### 10/29
--
+### 11/5
+- LED attachment:
+- Screen attachment:
+    - If there's enough space, we can include the LED as well
+    - Screen inside vs. outside:
+        - Privacy -- what kind of functions would be on either side?
+- Next steps:
+    - Cardboard + plastic prototype -- think about form, weight
+    - Thinking Apple watch-size screen
 
 ## Kene: Smoke Alarm
+
+### 11/5
+- Interface for the app (on Figma)
+    - Thinking about the screen size -- see [Google thermostat](https://store.google.com/us/product/nest_thermostat)
+    - Add color to the physical (complete opposite of Google Nest; stand out, but in an aesthetic way) -- maybe more muted colors, so that it stands out but isn't distracting 
+- Other smoke alarm apps for reference:
+    - [KIDDE](https://apps.apple.com/us/app/kidde/id942334464): can actually share information (e.g., status of alarm, bright colors and icons)
+    - [Google Nest](https://store.google.com/us/product/nest_protect_2nd_gen?hl=en-US&pli=1): expensive, alarm itself doesn't have much of a visual 
+        - Does ionization still work without connecting it to electricity?
+- Problem: 
+    - If you're adding a screen, then will people be able to see it? 
+- Next steps:
+    - Lo-fi rendering of the interface (i.e., screen)
+    - Review video on how remote connection between app and alarm works
+    - Try to find a system that avoids using batteries (why do smoke alarms need batteries in the first place, if the reaction is chemical?)
+    - See: [Arduino Smoke Detector](https://www.geeksforgeeks.org/how-to-make-smoke-detection-alarm-using-arduino/) using the [MQ2](https://www.amazon.com/Analog-Breakout-Arduino-Raspberry-ESP8266/dp/B09DVM5BB8/)
+    - Make a 3D model rendering -- try Bezi to render
+
 
 ### 10/29
 - Two components -- (1) an app for controlling the smoke alarm remotely, and (2) an interface for the alarm that shows its status
@@ -49,6 +96,17 @@ Progress reports and meeting notes for the prototyping phase of the class projec
 
 ## Nouman: Picture Frame
 
+## 11/4
+- Can fine-tune AI for specific use cases -- Llama is open source, makes it much more extensible. You can feed it data to focus on a specific subject.
+    - Want conversation to only happen for the art piece -- feed it only that documentation.
+- Challenges: 
+    - Mostly chat-based -- so there's an intermediate step of speech-to-text
+    - Need a strong GPU to train the model -- try the Hive, AWS EC2 instance
+- Next steps:
+    - Fine-tuning of LLM.
+    - Focus on single speaker for now.
+
+
 ### 10/29
 - There are two big pieces to this project: (1) setting up an AI language model that can respond to queries specific to the subject (e.g., a painting), and (2) placing this AI physically in context so that it can detect and interact with passersby.
     - Language model: You may want to start with training/researching how to build a text-based tool that responds to queries that you send it. Some places you could start: 
@@ -61,6 +119,16 @@ Progress reports and meeting notes for the prototyping phase of the class projec
 
 ## Srushti: Shower
 
+### 11/5
+- Display for shower -- how do you create different profiles? Requires a separate software.
+- See an existing pH filter, can potentially mod/add to it, and connect with mobile through Bluetooth or WiFi. 
+- Problem: 
+    - How do we make the add-on durable in wet/damp/moist spaces? See inspiration from other.
+    - How do you add a new profile? Voice commands? Mobile app?
+- Next steps: 
+    - Sink hose-attachment, add mod to the shower head to add filter
+    - How to add display -- see example of Fontana showerhead; display lets you choose a profile associated with a pH level
+
 ### 10/29
 - There are two approaches you have proposed taking with the design -- either (1) a system that is installed at home, or (2) a modular tool that you can attach to showerheads.
     - Home: How can you attach a digital touch display with the mechanical settings of a showerhead? See if there are examples in the market today and how they are installed. 
@@ -69,6 +137,18 @@ Progress reports and meeting notes for the prototyping phase of the class projec
         - An example I found of a [slip-on hose](https://rinseroo.com/)
 
 ## [Stacy](https://certain-fight-212.notion.site/Fall-2024-Human-Computer-Interaction-Design-79f22cbe9b614532a0c03558631aee9e): Food Container
+
+### 11/5
+- Tested with cardboard, tried with wrapped candy, as well as with cooked food -- ChatGPT was able to recognize in both cases, even though there wasn't that much light. 
+- Problem: even though used the wide-angle, it can only detect a small area -- potentially set camera in two parts of the lid.
+- Automate the process of taking the picture and asking it to identify
+- Next steps:
+    - Try with a larger surface screen (e.g., tablet, iPad), or a smaller container 
+    - Automation of the queries you're sending to ChatGPT:
+        - Shrink down the AI to focus on your specific needs
+    - Also look into wider camera (confirm size of iPhone camera)
+    - Consider standardizing the size of the lid
+
 
 ### 10/29
 - You already found that ChatGPT is able to detect the contents of a picture -- how accurate is it when simulating real life examples?
@@ -85,6 +165,18 @@ Progress reports and meeting notes for the prototyping phase of the class projec
         - [bite.ai](https://bite.ai/food-recognition/)
 
 ## Vaishnavi: Weight Scale
+
+### 11/5
+- Speaking with a UX researcher -- want to pitch to them
+- Testing ChatGPT, Gemini, Claude:
+    - Gemini: Said to consult a professional, gave some context
+    - GPT + Claude: Gave complete information, but different details; Claude asked about specifics, while GPT was more general; information was mostly similar
+- TTS and STT: exploring options
+- Next steps:
+    - Test Raspberry Pi: How to send information from laptop to Raspberry Pi and back.
+    - How would you connect from weight machine to Raspberry Pi? Is there some way to get the numbers? 
+    - Open up scale -- how to add Bluetooth to an existing device?
+    - See other models of weight machines with Bluetooth.
 
 ### 10/29
 - A big part of your design is an empathetic, motivational response to using the scale. To that end, it'll be important to have a text-to-speech model that is able to deliver that nuance through its intonation.
