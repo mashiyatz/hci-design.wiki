@@ -159,7 +159,8 @@ _GitHub_
 
 ## Week 9b: Digital Prototyping with XR
 * **Activity:** Let's share updates on our R&D process. What have you tested so far and what were your findings? What do you plan on doing next? I'll record our notes on our class repository.  
-* **Lecture:** I'll share a quick demonstration of Bezi for building a interactive 3D environment for prototyping in VR -- and show how it compares with building a simple scene to a headset using Unity. 
+* **Lecture:** I'll share a quick demonstration of Bezi for building a interactive 3D environment for prototyping in VR -- and show how it compares with building a simple scene to a headset using Unity.
+    - [For Amusement Only](https://www.virtualvector.xyz/fao-write-up-unity-class/): A mixed reality experience using both a VR headset and a custom controller. [Video documentation](https://drive.google.com/file/d/1eiGT3-Z011CxFcvh8_Z1ioBsKV24S1OB/view) included. An .apk for the Meta Quest is available for download!
 * **Workshop:** Continue working on your project -- some tasks you may find helpful are written below:
     - Begin writing a bill of materials for your prototype, identifying the item you need, a link to where it can be purchased, its cost, a description, and purpose -- I'll compile these materials for the department, so that we get our tools as soon as possible and adjust our process according to our constraints. 
     - **Share and update your blog** so that we can keep up with each other's progress. Have a look at each other's blogs and share insights.
