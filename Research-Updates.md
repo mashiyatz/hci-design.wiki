@@ -14,8 +14,9 @@ Progress reports and meeting notes for the prototyping phase of the class projec
     - See other digital tools -- buzzer vs. speaker?
 - Solar-powered -- required light, will increase production cost
 - Next steps: 
-    - Audio output
-    - Digital screen
+    - [Audio output (piezo)](https://www.ardumotive.com/how-to-use-a-buzzer-en.html)
+    - [Digital display](https://docs.arduino.cc/learn/electronics/lcd-displays/)
+    - [Angle measurement with IMU](https://itp.nyu.edu/physcomp/lessons/accelerometers-gyros-and-imus-the-basics/)
 
 ### 10/29
 - Considering three add-ons while maintaining the shape and weight of the tool:
@@ -39,6 +40,7 @@ Progress reports and meeting notes for the prototyping phase of the class projec
     - See: 
         - [Wacom VR Pen](https://www.creativebloq.com/3d/draft-what-is-a-vr-stylus-and-who-needs-one)
         - [Logitech VR Pen](https://www.logitech.com/en-us/products/vr/mx-ink.html)
+        - What can Gravity Sketch already do, and what would you like to improve?
 
 
 ### 10/29
@@ -100,7 +102,7 @@ Progress reports and meeting notes for the prototyping phase of the class projec
 
 ## Nouman: Picture Frame
 
-## 11/4
+## 11/5
 - Can fine-tune AI for specific use cases -- Llama is open source, makes it much more extensible. You can feed it data to focus on a specific subject.
     - Want conversation to only happen for the art piece -- feed it only that documentation.
 - Challenges: 
@@ -171,7 +173,10 @@ Progress reports and meeting notes for the prototyping phase of the class projec
 ## Vaishnavi: Weight Scale
 
 ### 11/5
-- Speaking with a UX researcher -- want to pitch to them
+- Speaking with a UX researcher -- want to pitch to them.
+    - Some resources:
+        - [10-20-30 rule](https://guykawasaki.com/the-only-10-slides-you-need-in-your-pitch/): Keep your presentation short and to the point, and include the information the audience wants and needs to know.
+        - [Akio Toyoda's Woven City presentation](https://www.youtube.com/watch?v=NME7pGh-7rk): A good example of presentation style -- you don't want to read off of slides or notes!
 - Testing ChatGPT, Gemini, Claude:
     - Gemini: Said to consult a professional, gave some context
     - GPT + Claude: Gave complete information, but different details; Claude asked about specifics, while GPT was more general; information was mostly similar
