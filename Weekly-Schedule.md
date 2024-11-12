@@ -167,9 +167,10 @@ _GitHub_
     - Design the next iteration of your prototype -- try to either: (1) test a feature or assumption with as simple a setup as possible, or (2) simulate the setting and experience of using your device with the 3D tool (e.g., Unity, Bezi, ShapesXR, etc.) of your choice. Make sure to document any user testing! 
 
 ## Week 10: Prototyping with the Raspberry Pi 
-* **Activity:** Let's discuss sustainability in the design process, and how we can prototype responsibly. How can we practice taking only what we need?  
-* **Lecture:** I'll set up a Raspberry Pi and connect it with an Arduino and screen, and run a Linux build of a Unity project.  
-* **Workshop**: Try building one of your old Unity projects into Raspberry Pi, and note any errors that arise in the process.  
+* **Activity:** Let's discuss sustainability in the design process, and how we can prototype responsibly. How do we practice taking only what we need? How is that reflected in our bill of materials?
+* **Lecture:** I'll set up a Raspberry Pi using [Balena Etcher](https://etcher.balena.io/) or the [Raspberry Pi Imager](https://www.raspberrypi.com/software/) to mount an OS, then use [Filezilla](https://filezilla-project.org/) to transfer files between the Pi and my PC.
+    - If you're interested in following along, try building one of your old Unity projects into Raspberry Pi, and note any errors that arise in the process. The Raspberry Pi runs on Linux, so your usual builds will not work. How would we get around this limitation?
+* **Workshop**: We'll continue research and development of our projects -- I will meet with each of you individually to help you get started on your next steps.  
 
 **Assignments:**
 * Record of video of you using your project. In the video, or in writing, address your next steps and obstacles, and share an outline mapping your production process between now and the end of the semester.
