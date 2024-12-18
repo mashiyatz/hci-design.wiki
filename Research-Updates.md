@@ -1,7 +1,14 @@
 # Project Updates
 Progress reports and meeting notes for the prototyping phase of the class project.
 
-## Aditi: Level Tool  
+## Aditi: ~Level Tool~ Automated Backscratcher
+
+### 11/12
+- Switching topics! For the backscratcher, there are a few different pieces worth looking into:
+    - Motor: Look into what kind of motor makes the most sense to use. A DC motor is the easiest to set up, but a [servo motor](https://itp.nyu.edu/physcomp/labs/labs-arduino-digital-and-analog/servo-motor-control-with-an-arduino/) could offer some more flexibility in the movement pattern. Using a [DC motor with an H-bridge](https://itp.nyu.edu/physcomp/labs/motors-and-transistors/dc-motor-control-using-an-h-bridge/) is also an option for more control. You may also consider using a [stepper motor](https://itp.nyu.edu/physcomp/labs/motors-and-transistors/lab-controlling-a-stepper-motor-with-a-step-and-direction-driver/). 
+    - Sound: If you'd like to play some kind of music, you may want to have an SD card loaded with what you want to play. [Here](https://itp.nyu.edu/physcomp/lab-playing-wav-files-from-an-arduino/) is an option for how you could set that up.
+- The physical setup may also be a bit complicated -- see if you can model it using some cardboard or other cheaper materials.
+
 
 ### 11/5
 - Accessibility -- audio features + digital display
@@ -30,6 +37,10 @@ Progress reports and meeting notes for the prototyping phase of the class projec
 
 ## Florence: OASO Stylus
 
+### 11/12
+- How can you make some of the features of apps like Gravity Sketch easier for the user if you used your stylus?
+- Try making some paper prototypes or drawings of the pen -- how would a user know how to distinguish the different features you have identified?
+
 ### 11/5
 - AR/VR component: Need glasses that can connect via Bluetooth to a pen -- 
     - Any apps that already exist that let you connect headset to pen via Bluetooth. 
@@ -51,6 +62,10 @@ Progress reports and meeting notes for the prototyping phase of the class projec
 
 ## Jackson: Wallet
 
+### 11/12
+- Working on creating a simulation in Unity -- will users be able to interact with it in VR or in any other way virtually? 
+- Experimenting with different designs with cardboard/plastic will help us understand how large a screen is comfortable for users.
+
 ### 11/5
 - LED attachment:
 - Screen attachment:
@@ -62,6 +77,11 @@ Progress reports and meeting notes for the prototyping phase of the class projec
     - Thinking Apple watch-size screen
 
 ## Kene: Smoke Alarm
+
+### 11/12
+- Considering simulating the smoke alarm model in Unity -- you can use the [Unity Recorder](https://learn.unity.com/tutorial/working-with-unity-recorder) package to create a demo through the editor.
+- There are some gas sensors that are readymade, but it will probably be better to get a small one that connects with the Arduino. 
+- Existing smoke alarms often do not distinguish between what it senses or how much -- perhaps color or sound could help?
 
 ### 11/5
 - Interface for the app (on Figma)
@@ -89,6 +109,10 @@ Progress reports and meeting notes for the prototyping phase of the class projec
 
 ## [Meltem](https://zippy-marble-8bf.notion.site/MELTEM-ALAY-1046f8c35ea580adb9caef20944486bb): Moka Pot
 
+### 11/12
+- A water level sensor may be the best tool for measuring when the coffee is ready -- but can all of the components (Arduino, buzzer, sensor) fit within the base of the pot?
+- A heat resistant enclosure or something similar will be necessary to protect the electronics from the actual process of making coffee -- how do electric kettles and other tools handle heat? With that in mind, does it make sense to fix the electronics to the base?  
+
 ### 10/29
 - Goal is to send a signal for when the coffee is ready -- but how do we define "ready"?
     - Time: If the moka pot is a certain size, the amount of time you need to wait is consistent → this setup is simpler and will not need too many components.
@@ -102,7 +126,13 @@ Progress reports and meeting notes for the prototyping phase of the class projec
 
 ## Nouman: Picture Frame
 
-## 11/5
+### 11/12
+- Testing out playing and pausing a video with the sensor, but there seem to be some issues -- what if you simplified the example further, so that instead of playing a video, you show/hide an image? You can write a simple function to toggle the `display` styling of the html element.
+- Looking into the Llama implementation, it seems that finetuning the model requires some preprocess. See some discussions that people are having about similar issues.
+    - [Restrict responses to local data](https://stackoverflow.com/questions/76017774/how-to-restrict-llama-index-queries-to-respond-only-from-local-data)
+    - [Limit LLaMa to specific topics](https://www.reddit.com/r/LocalLLaMA/comments/15kkukk/limit_the_inputoutput_of_llama_2_to_specific/?rdt=46927)
+
+### 11/5
 - Can fine-tune AI for specific use cases -- Llama is open source, makes it much more extensible. You can feed it data to focus on a specific subject.
     - Want conversation to only happen for the art piece -- feed it only that documentation.
 - Challenges: 
@@ -125,6 +155,10 @@ Progress reports and meeting notes for the prototyping phase of the class projec
 
 ## Srushti: Shower
 
+### 11/12
+- Let's dive deeper into the problem at hand -- how do we automate filtering out a pH? Here is an example of [measuring the pH level](https://circuitdigest.com/microcontroller-projects/arduino-ph-meter) with an Arduino -- but this isn't enough for a filter. You will need to add your own kind of mechanism for filtering pH. 
+    - One idea: (1) Let the user choose their preferred pH level. (2) If the pH meter measures higher or lower than the preferred level, maybe within some range, then (3) activate a switch to block the water flow, using a servo motor.
+
 ### 11/5
 - Display for shower -- how do you create different profiles? Requires a separate software.
 - See an existing pH filter, can potentially mod/add to it, and connect with mobile through Bluetooth or WiFi. 
@@ -143,6 +177,10 @@ Progress reports and meeting notes for the prototyping phase of the class projec
         - An example I found of a [slip-on hose](https://rinseroo.com/)
 
 ## [Stacy](https://certain-fight-212.notion.site/Fall-2024-Human-Computer-Interaction-Design-79f22cbe9b614532a0c03558631aee9e): Food Container
+
+### 11/12
+- After testing with a smaller container, it seems like the issue is the same -- the camera is too close, and not wide enough to see all of the food. Could multiple cameras be used instead, to record from multiple views? How would this look on the container?
+- Look into the [Raspberry Pi camera modules](https://www.raspberrypi.com/documentation/accessories/camera.html) and see how they might serve you. 
 
 ### 11/5
 - Tested with cardboard, tried with wrapped candy, as well as with cooked food -- ChatGPT was able to recognize in both cases, even though there wasn't that much light. 
@@ -171,6 +209,11 @@ Progress reports and meeting notes for the prototyping phase of the class projec
         - [bite.ai](https://bite.ai/food-recognition/)
 
 ## Vaishnavi: Weight Scale
+
+### 11/12
+- Claude is the preferred AI model for responding to relevant queries in a thoughtful way.
+- The iHome machine doesn't seem possible to disassemble for any sort of modding -- what if we built our own weight machine from scratch? 
+    - [See this example](https://www.instructables.com/How-to-Build-Arduino-Weighing-Scales/) -- for the purpose of a prototype, perhaps you can consider building a smaller-scale machine so that you don't need to source as many [load cells](https://randomnerdtutorials.com/arduino-load-cell-hx711/) and can instead focus on the entire interaction.
 
 ### 11/5
 - Speaking with a UX researcher -- want to pitch to them.
