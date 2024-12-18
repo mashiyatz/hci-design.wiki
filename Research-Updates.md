@@ -1,7 +1,7 @@
 # Project Updates
 Progress reports and meeting notes for the prototyping phase of the class project.
 
-## Aditi: ~Level Tool~ Automated Backscratcher
+## Aditi: ~~Level Tool~~ Backscratcher
 
 ### 11/12
 - Switching topics! For the backscratcher, there are a few different pieces worth looking into:
