@@ -122,7 +122,7 @@ _GitHub_
 * Have another look at the alterations you've come up with for Project 2, and consider what you would need to actually build them. Choose one or more features and research their implementation -- see if you can distill them to as few discrete additions possible. What do you compromise about each idea through this exercise of simplification? 
 * Create a paper prototype of one of these features -- use scrap and tape, sketches and flow charts -- that can help you and a potential playtester (i.e., your classmates) test an assumption you may have through a quick roleplay. Be prepared to share in class! 
 
-## Week 8a: Prototyping for XR
+## Week 8: Prototyping for XR
 *Note: The original agenda for this week's class is below -- if you feel that you would benefit from taking a deeper dive into these topics, let me know and we'll make time to include them.*
 
 * **Activity:** Let's share our paper prototypes with each other, and record any insights into our ideas. What exactly is the role of a prototype? Let's discuss as a class our expectations, and what you want to communicate through your creations by the end of the semester. 
@@ -134,19 +134,7 @@ _GitHub_
 * (Optional) Try 3D scanning your device for the activity above.
 * Iterate upon your paper prototype, and begin a list of materials you will need to create a prototype. Consider what we've learned as part of your toolkit, while also aiming for simplicity -- how would these tools serve you towards better capturing the discretized changes you've already identified?  
  
-## Week 8b: Roleplaying & Paper Prototyping 
-
-* **Activity**: Choose one of your ideas for your prototype. Break down how it is used into steps, and be as specific as possible, identifying the action that the user must make for each step, and the senses or abilities needed to complete it. 
-* **Lecture**: Our creative process is naturally filled with assumptions about how our users will interact with our work. Prototypes let us test these assumptions, and craft more informed hypotheses that we can test in kind through iteration. 
-    * Example: We're redesigning the entrance to 16W 61st Street. What are the changes we want to include? What are all the steps for getting through the entrance, given those new features? What assumptions are we making about this whole process, and how can we test them *in our classroom*?
-* **Workshop**: Let's build our own prototypes -- identify an assumption you have about your device, and design a prototype that will let you test it with your classmates. These can be hand drawn, acted out, or even spoken aloud!
-    * We'll alternate between 7 minutes of prototyping, followed by another 7 minutes of testing, and repeat this for a few rounds. With each round, refine your prototype, or choose another assumption that you wish to test. 
-    * Make sure to *document* what you observe, or questions that arise in the process. Take pictures, videos, or write notes. 
-
-**Assignments**
-* Begin a bill of materials you will need to create a prototype. Consider what we've learned as part of your toolkit, and identify what you need to research, especially in terms of technologies. You will soon determine whether a physical prototype or virtual prototype will be more appropriate for your project.
-
-## Week 9a: Multisensory Immersive Experiences
+## Week 9: Multisensory Immersive Experiences
 *Note: The original agenda for this week's class is below -- if you feel that you would benefit from taking a deeper dive into these topics, let me know and we'll make time to include them.*
 
 * **Activity:** Let's look at some of the projects requested on **Makers Making Change** -- what are other spaces where you have see channels open for various abilities? What does it mean for something to be open source? We'll look at the licensing details at Unity, and I'll share some alternatives I would consider and why.
@@ -156,15 +144,6 @@ _GitHub_
 **Assignments:**
 * Catch up on any missed assignments, and update your documentation to include your explorations thus far.
 * Start gathering the materials you will need for your prototype, the earlier you get them, the better. Remember, we are not reinventing the wheel -- working with code and electronics allows us to have finer control over customization. Be judicious about what you need to make, and what's already available. 
-
-## Week 9b: Digital Prototyping with XR
-* **Activity:** Let's share updates on our R&D process. What have you tested so far and what were your findings? What do you plan on doing next? I'll record our notes on our class repository.  
-* **Lecture:** I'll share a quick demonstration of Bezi for building a interactive 3D environment for prototyping in VR -- and show how it compares with building a simple scene to a headset using Unity.
-    - [For Amusement Only](https://www.virtualvector.xyz/fao-write-up-unity-class/): A mixed reality experience using both a VR headset and a custom controller. [Video documentation](https://drive.google.com/file/d/1eiGT3-Z011CxFcvh8_Z1ioBsKV24S1OB/view) included. An .apk for the Meta Quest is available for download!
-* **Workshop:** Continue working on your project -- some tasks you may find helpful are written below:
-    - Begin writing a bill of materials for your prototype, identifying the item you need, a link to where it can be purchased, its cost, a description, and purpose -- I'll compile these materials for the department, so that we get our tools as soon as possible and adjust our process according to our constraints. 
-    - **Share and update your blog** so that we can keep up with each other's progress. Have a look at each other's blogs and share insights.
-    - Design the next iteration of your prototype -- try to either: (1) test a feature or assumption with as simple a setup as possible, or (2) simulate the setting and experience of using your device with the 3D tool (e.g., Unity, Bezi, ShapesXR, etc.) of your choice. Make sure to document any user testing! 
 
 ## Week 10: Prototyping with the Raspberry Pi 
 * **Activity:** Let's discuss sustainability in the design process, and how we can prototype responsibly. How do we practice taking only what we need? How is that reflected in our bill of materials?

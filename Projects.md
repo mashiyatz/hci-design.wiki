@@ -26,7 +26,7 @@ Some references that might be helpful:
 # Project 3 (Due Week 15): Dreams Made Real Through Prototyping
 Choose one of your ideas, and implement it in your device in such a way that it communicates the newly-added function to its user and audience. Focus on interaction to draw out this feature -- what kind of inputs bring a user towards action?
 
-Try to convince us that we're missing out if we don't build it! 
+Try to convince us that we're missing out if we don't build it! A successful project for the purpose of this class is thoroughly researched through an academic, design, business or other framework and inspires emergent questions about the subject. It is well-documented, such that others can follow along and learn from your work, and perhaps iterate upon it through experiments of their own. And it has undergone multiple iterations, delivering keen insights into its design that otherwise could not have been explored.
 
 # References
 
